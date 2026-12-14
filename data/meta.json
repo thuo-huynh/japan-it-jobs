@@ -1,5 +1,40 @@
 {
- "updatedAt": "",
- "sources": [],
- "history": []
+ "updatedAt": "2026-12-15T00:40+09:00",
+ "sources": [
+  {
+   "id": "tokyodev",
+   "ok": true,
+   "lastRun": "2026-12-15",
+   "lastSuccess": "2026-12-15",
+   "jobCount": 140,
+   "consecutiveFailures": 0,
+   "error": null
+  },
+  {
+   "id": "japandev",
+   "ok": true,
+   "lastRun": "2026-12-15",
+   "lastSuccess": "2026-12-15",
+   "jobCount": 278,
+   "consecutiveFailures": 0,
+   "error": null
+  },
+  {
+   "id": "gaijinpot",
+   "ok": false,
+   "lastRun": "2026-12-15",
+   "lastSuccess": null,
+   "jobCount": 0,
+   "consecutiveFailures": 1,
+   "error": "RuntimeError: GaijinPot: no IT job links found"
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-15",
+   "open": 319,
+   "new": 319,
+   "closed": 0
+  }
+ ]
 }

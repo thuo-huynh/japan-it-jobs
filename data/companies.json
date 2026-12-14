@@ -1,1 +1,1823 @@
-[]
+[
+ {
+  "slug": "money-forward",
+  "name": "Money Forward",
+  "logoUrl": null,
+  "openJobs": 30,
+  "categories": [
+   "security",
+   "backend",
+   "other",
+   "em",
+   "qa",
+   "devops",
+   "ml",
+   "mobile"
+  ],
+  "tech": [
+   "Ruby",
+   "AWS",
+   "Kubernetes",
+   "Kotlin",
+   "Azure",
+   "Docker"
+  ],
+  "cities": [
+   "Minato-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 21000000
+ },
+ {
+  "slug": "estie",
+  "name": "estie",
+  "logoUrl": null,
+  "openJobs": 17,
+  "categories": [
+   "ml",
+   "backend",
+   "other",
+   "data",
+   "em",
+   "qa",
+   "devops"
+  ],
+  "tech": [
+   "Python",
+   "React",
+   "TypeScript",
+   "JavaScript",
+   "Next.js",
+   "Node.js"
+  ],
+  "cities": [
+   "Remote",
+   "Tokyo"
+  ],
+  "salaryMin": 4000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "exawizards",
+  "name": "ExaWizards",
+  "logoUrl": null,
+  "openJobs": 17,
+  "categories": [
+   "ml",
+   "qa",
+   "security",
+   "devops",
+   "fullstack",
+   "other"
+  ],
+  "tech": [
+   "AWS",
+   "TypeScript",
+   "LLM",
+   "React",
+   "JavaScript",
+   "Python"
+  ],
+  "cities": [
+   "Minato-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 5000000,
+  "salaryMax": 14000000
+ },
+ {
+  "slug": "abbeal",
+  "name": "abbeal",
+  "logoUrl": null,
+  "openJobs": 15,
+  "categories": [
+   "other",
+   "data",
+   "fullstack",
+   "ml",
+   "qa"
+  ],
+  "tech": [
+   "AWS",
+   "Python",
+   "JavaScript",
+   "MySQL",
+   "TypeScript",
+   "React"
+  ],
+  "cities": [
+   "Minato-ku",
+   "Nagoya",
+   "Remote",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 16000000
+ },
+ {
+  "slug": "telexistence",
+  "name": "Telexistence",
+  "logoUrl": null,
+  "openJobs": 15,
+  "categories": [
+   "other",
+   "ml"
+  ],
+  "tech": [
+   "Python",
+   "C++",
+   "Docker",
+   "PyTorch",
+   "AWS",
+   "GCP"
+  ],
+  "cities": [
+   "Ota-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "mujin",
+  "name": "Mujin",
+  "logoUrl": null,
+  "openJobs": 11,
+  "categories": [
+   "mobile",
+   "devops",
+   "other",
+   "qa",
+   "backend"
+  ],
+  "tech": [
+   "Python",
+   "C++",
+   "Docker",
+   "Go",
+   "Kubernetes",
+   "TypeScript"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 4500000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "ai-robot-association-airoa",
+  "name": "AI Robot Association (AIRoA)",
+  "logoUrl": null,
+  "openJobs": 10,
+  "categories": [
+   "data",
+   "other",
+   "fullstack"
+  ],
+  "tech": [
+   "Python",
+   "C++",
+   "LLM",
+   "PyTorch",
+   "AWS",
+   "GCP"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 5000000,
+  "salaryMax": 30000000
+ },
+ {
+  "slug": "japan-trading-card-center",
+  "name": "Japan Trading Card Center",
+  "logoUrl": null,
+  "openJobs": 10,
+  "categories": [
+   "other",
+   "em",
+   "data",
+   "fullstack",
+   "ml",
+   "mobile",
+   "devops"
+  ],
+  "tech": [
+   "AWS",
+   "GCP",
+   "LLM",
+   "TypeScript",
+   "Go",
+   "Flutter"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 10000000,
+  "salaryMax": 50000000
+ },
+ {
+  "slug": "paypay",
+  "name": "PayPay",
+  "logoUrl": null,
+  "openJobs": 10,
+  "categories": [
+   "qa",
+   "backend",
+   "devops",
+   "frontend",
+   "other",
+   "ml",
+   "data"
+  ],
+  "tech": [
+   "Kubernetes",
+   "AWS",
+   "Python",
+   "Docker",
+   "LLM",
+   "Spark"
+  ],
+  "cities": [
+   "Minato-ku",
+   "Remote",
+   "Tokyo"
+  ],
+  "salaryMin": null,
+  "salaryMax": null
+ },
+ {
+  "slug": "hennge",
+  "name": "HENNGE",
+  "logoUrl": null,
+  "openJobs": 9,
+  "categories": [
+   "security",
+   "fullstack",
+   "other",
+   "mobile",
+   "devops"
+  ],
+  "tech": [
+   "AWS",
+   "Python",
+   "Go",
+   "TypeScript",
+   "React",
+   "Vue"
+  ],
+  "cities": [
+   "Shibuya-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "datachain",
+  "name": "Datachain",
+  "logoUrl": null,
+  "openJobs": 8,
+  "categories": [
+   "backend",
+   "other",
+   "frontend",
+   "devops",
+   "security"
+  ],
+  "tech": [
+   "TypeScript",
+   "Swift",
+   "AWS",
+   "Azure",
+   "Kubernetes",
+   "Node.js"
+  ],
+  "cities": [
+   "Remote"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 8000000
+ },
+ {
+  "slug": "wayve-ai",
+  "name": "Wayve AI",
+  "logoUrl": null,
+  "openJobs": 8,
+  "categories": [
+   "other",
+   "data",
+   "ml",
+   "devops"
+  ],
+  "tech": [
+   "Docker",
+   "C++",
+   "Python",
+   "AWS",
+   "GCP",
+   "Azure"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "qubitcore",
+  "name": "Qubitcore",
+  "logoUrl": null,
+  "openJobs": 6,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "C++",
+   "Docker"
+  ],
+  "cities": [
+   "Okinawa",
+   "Other"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 10000000
+ },
+ {
+  "slug": "rapyuta-robotics",
+  "name": "Rapyuta Robotics",
+  "logoUrl": null,
+  "openJobs": 6,
+  "categories": [
+   "em",
+   "security",
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "C++"
+  ],
+  "cities": [
+   "Koto-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "geniee",
+  "name": "Geniee",
+  "logoUrl": null,
+  "openJobs": 5,
+  "categories": [
+   "ml",
+   "em",
+   "other"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Next.js",
+   "Python",
+   "AWS"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 40000000
+ },
+ {
+  "slug": "meetsmore",
+  "name": "MeetsMore",
+  "logoUrl": null,
+  "openJobs": 5,
+  "categories": [
+   "em",
+   "security",
+   "other"
+  ],
+  "tech": [
+   "TypeScript",
+   "React",
+   "Node.js",
+   "AWS",
+   "JavaScript",
+   "Kubernetes"
+  ],
+  "cities": [
+   "Chuo-ku"
+  ],
+  "salaryMin": 6500000,
+  "salaryMax": 14000000
+ },
+ {
+  "slug": "nalalys",
+  "name": "NaLaLys",
+  "logoUrl": null,
+  "openJobs": 5,
+  "categories": [
+   "ml",
+   "other",
+   "qa",
+   "devops"
+  ],
+  "tech": [
+   "JavaScript",
+   "Node.js",
+   "Go",
+   "Python",
+   "AWS",
+   "GCP"
+  ],
+  "cities": [
+   "Minatoku"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 10800000
+ },
+ {
+  "slug": "paypay-card",
+  "name": "PayPay Card",
+  "logoUrl": null,
+  "openJobs": 5,
+  "categories": [
+   "ml",
+   "qa",
+   "devops",
+   "other",
+   "backend"
+  ],
+  "tech": [
+   "Kubernetes",
+   "AWS",
+   "GCP",
+   "Azure",
+   "Terraform",
+   "LLM"
+  ],
+  "cities": [
+   "Remote",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "paypay-card-corporation",
+  "name": "PayPay Card Corporation",
+  "logoUrl": null,
+  "openJobs": 5,
+  "categories": [
+   "ml",
+   "qa",
+   "backend",
+   "devops"
+  ],
+  "tech": [
+   "AWS",
+   "Kubernetes",
+   "Java",
+   "GCP",
+   "Azure",
+   "Terraform"
+  ],
+  "cities": [
+   "Chiyoda City"
+  ],
+  "salaryMin": null,
+  "salaryMax": null
+ },
+ {
+  "slug": "ly-corporation",
+  "name": "LY Corporation",
+  "logoUrl": null,
+  "openJobs": 4,
+  "categories": [
+   "mobile",
+   "backend",
+   "other"
+  ],
+  "tech": [
+   "Kotlin",
+   "Android",
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Vue"
+  ],
+  "cities": [
+   "Fukuoka",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "powerx",
+  "name": "PowerX",
+  "logoUrl": null,
+  "openJobs": 4,
+  "categories": [
+   "ml",
+   "qa",
+   "other"
+  ],
+  "tech": [
+   "AWS",
+   "GCP",
+   "Azure",
+   "C++",
+   "Kubernetes",
+   "Docker"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "treasure-ai",
+  "name": "Treasure AI",
+  "logoUrl": null,
+  "openJobs": 4,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Ruby",
+   "Python",
+   "React",
+   "Go",
+   "Java",
+   "Kotlin"
+  ],
+  "cities": [
+   "Minato-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "wizcorp",
+  "name": "Wizcorp",
+  "logoUrl": null,
+  "openJobs": 4,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "C#",
+   "C++",
+   "Unity",
+   "Python",
+   "Ruby",
+   "Go"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 4200000,
+  "salaryMax": 7920000
+ },
+ {
+  "slug": "blued",
+  "name": "BLUED",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "fullstack",
+   "other"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Node.js",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Meguro-ku"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 13000000
+ },
+ {
+  "slug": "eve-autonomy",
+  "name": "eve autonomy",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "other",
+   "qa"
+  ],
+  "tech": [
+   "Python",
+   "C++",
+   "Go",
+   "Rust"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 4500000,
+  "salaryMax": 11000000
+ },
+ {
+  "slug": "gazai",
+  "name": "GAZAI",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "ml",
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "LLM",
+   "React",
+   "TypeScript",
+   "JavaScript",
+   "Go"
+  ],
+  "cities": [
+   "Other",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "kanaria-tech",
+  "name": "Kanaria Tech",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "ml",
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "PyTorch",
+   "C++",
+   "Docker"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "lunaris",
+  "name": "Lunaris",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "other",
+   "fullstack"
+  ],
+  "tech": [
+   "Elixir",
+   "React",
+   "React Native",
+   "Vue",
+   "Angular",
+   "AWS"
+  ],
+  "cities": [
+   "Musashino-shi"
+  ],
+  "salaryMin": 4500000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "metanomaly",
+  "name": "Metanomaly",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "fullstack",
+   "other"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Node.js",
+   "AWS",
+   "Docker"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "owndays",
+  "name": "Owndays",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "other",
+   "devops"
+  ],
+  "tech": [
+   "AWS",
+   "Kubernetes",
+   "GCP",
+   "Azure",
+   "Docker",
+   "Terraform"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 4000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "paypay-securities",
+  "name": "PayPay Securities",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "backend",
+   "devops"
+  ],
+  "tech": [
+   "AWS",
+   "Python",
+   "Java",
+   "Kotlin",
+   "Scala",
+   "PHP"
+  ],
+  "cities": [
+   "Shinjuku-ku",
+   "Tokyo"
+  ],
+  "salaryMin": null,
+  "salaryMax": null
+ },
+ {
+  "slug": "toridori",
+  "name": "toridori",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "backend",
+   "devops",
+   "qa"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Node.js",
+   "Ruby",
+   "AWS"
+  ],
+  "cities": [
+   "Shibuya-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 4500000,
+  "salaryMax": 11000000
+ },
+ {
+  "slug": "ultra-tendency",
+  "name": "Ultra Tendency",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "other",
+   "data"
+  ],
+  "tech": [
+   "AWS",
+   "GCP",
+   "Azure",
+   "Terraform",
+   "Spark",
+   "Python"
+  ],
+  "cities": [
+   "Minato-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 20000000
+ },
+ {
+  "slug": "zeals",
+  "name": "Zeals",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "security",
+   "fullstack",
+   "devops"
+  ],
+  "tech": [
+   "AWS",
+   "GCP",
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Vue"
+  ],
+  "cities": [
+   "Meguro-ku"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "alpaca",
+  "name": "Alpaca",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Go",
+   "Java",
+   "Kotlin",
+   "Scala",
+   "C#",
+   "C++"
+  ],
+  "cities": [
+   "Remote"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "axelspace",
+  "name": "Axelspace",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "C++",
+   "AWS",
+   "PostgreSQL"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "bluefield-energy",
+  "name": "Bluefield Energy",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "devops",
+   "other"
+  ],
+  "tech": [
+   "Azure",
+   "C#",
+   "Docker",
+   "Python",
+   "Terraform",
+   "TypeScript"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "channel",
+  "name": "Channel",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "TypeScript",
+   "AWS",
+   "Kubernetes",
+   "Docker",
+   "BigQuery"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 20000000
+ },
+ {
+  "slug": "deepx",
+  "name": "DeepX",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Node.js",
+   "Python",
+   "C++",
+   "Docker"
+  ],
+  "cities": [
+   "Bunkyo-ku"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "indeed",
+  "name": "Indeed",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "ml",
+   "data"
+  ],
+  "tech": [],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 11060000,
+  "salaryMax": 16580000
+ },
+ {
+  "slug": "infostellar",
+  "name": "Infostellar",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "TypeScript",
+   "React",
+   "Python",
+   "AWS",
+   "Kubernetes",
+   "Docker"
+  ],
+  "cities": [
+   "Shinjuku-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "jamm",
+  "name": "Jamm",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "backend",
+   "fullstack"
+  ],
+  "tech": [
+   "Go",
+   "AWS",
+   "Terraform",
+   "PostgreSQL",
+   "TypeScript",
+   "JavaScript"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 10000000
+ },
+ {
+  "slug": "japan-dev",
+  "name": "Japan Dev",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [],
+  "cities": [
+   "Remote",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "katix",
+  "name": "KATIX",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other",
+   "fullstack"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "Next.js",
+   "Rails",
+   "React",
+   "Vue"
+  ],
+  "cities": [
+   "Shibuya-ku"
+  ],
+  "salaryMin": 5000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "kraken-technologies",
+  "name": "Kraken Technologies",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "lowiro",
+  "name": "lowiro",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 4000000,
+  "salaryMax": 12000000
+ },
+ {
+  "slug": "mantra",
+  "name": "Mantra",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "backend",
+   "mobile"
+  ],
+  "tech": [
+   "Python",
+   "Django",
+   "Flutter",
+   "AWS",
+   "GCP",
+   "Android"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "mico",
+  "name": "Mico",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "data"
+  ],
+  "tech": [
+   "LLM",
+   "Python",
+   "FastAPI",
+   "AWS",
+   "GCP",
+   "Azure"
+  ],
+  "cities": [
+   "Minato-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 14000000
+ },
+ {
+  "slug": "moneytree",
+  "name": "Moneytree",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other",
+   "security"
+  ],
+  "tech": [
+   "AWS",
+   "LLM"
+  ],
+  "cities": [
+   "Remote",
+   "Tokyo"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
+ },
+ {
+  "slug": "monstarlab",
+  "name": "Monstarlab",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "ml",
+   "other"
+  ],
+  "tech": [
+   "TypeScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Java"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 5600000,
+  "salaryMax": 11060000
+ },
+ {
+  "slug": "polymer-capital",
+  "name": "Polymer Capital",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "C++",
+   "React",
+   "Python"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "rakuten-group",
+  "name": "Rakuten Group",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "data",
+   "qa"
+  ],
+  "tech": [
+   "Python",
+   "GCP",
+   "Azure",
+   "Kubernetes",
+   "Docker",
+   "Terraform"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 5600000,
+  "salaryMax": 13000000
+ },
+ {
+  "slug": "samansa",
+  "name": "SAMANSA",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other",
+   "mobile"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Next.js",
+   "Ruby",
+   "Rails",
+   "Flutter"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 5500000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "solafune",
+  "name": "Solafune",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "LLM",
+   "AWS",
+   "GCP",
+   "Azure"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 13000000
+ },
+ {
+  "slug": "synspective",
+  "name": "Synspective",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "fullstack",
+   "other"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "AWS"
+  ],
+  "cities": [
+   "Koto-ku",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "thecoo",
+  "name": "THECOO",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "backend",
+   "other"
+  ],
+  "tech": [
+   "JavaScript",
+   "Node.js",
+   "Go",
+   "Python",
+   "Java",
+   "Kubernetes"
+  ],
+  "cities": [
+   "Shibuya-ku"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 13000000
+ },
+ {
+  "slug": "two-sigma",
+  "name": "Two Sigma",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "Java",
+   "C++"
+  ],
+  "cities": [
+   "Minato-ku"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "visasq",
+  "name": "VISASQ",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "data",
+   "other"
+  ],
+  "tech": [
+   "GCP",
+   "Azure",
+   "TypeScript",
+   "Angular",
+   "Python",
+   "FastAPI"
+  ],
+  "cities": [
+   "Meguro-ku"
+  ],
+  "salaryMin": 5000000,
+  "salaryMax": 12000000
+ },
+ {
+  "slug": "visual-alpha",
+  "name": "Visual Alpha",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "other",
+   "fullstack"
+  ],
+  "tech": [
+   "React",
+   "Node.js",
+   "Python",
+   "PHP",
+   "Laravel",
+   "C++"
+  ],
+  "cities": [
+   "Minato-ku"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 12000000
+ },
+ {
+  "slug": "90ds",
+  "name": "90dS",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "Android",
+   "iOS",
+   "LLM"
+  ],
+  "cities": [
+   "Shibuya-ku"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "ai-robot-association",
+  "name": "AI Robot Association",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "C++",
+   "PyTorch",
+   "LLM"
+  ],
+  "cities": [
+   "Bunkyo-ku"
+  ],
+  "salaryMin": null,
+  "salaryMax": null
+ },
+ {
+  "slug": "andpad",
+  "name": "ANDPAD",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "backend"
+  ],
+  "tech": [
+   "Ruby",
+   "Rails",
+   "AWS",
+   "GCP",
+   "Azure",
+   "Kubernetes"
+  ],
+  "cities": [
+   "Chiyoda-ku"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 12000000
+ },
+ {
+  "slug": "aquent",
+  "name": "Aquent",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [],
+  "cities": [
+   "Minato-ku"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "authlete",
+  "name": "Authlete",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "security"
+  ],
+  "tech": [
+   "Java",
+   "GCP",
+   "Kubernetes",
+   "Terraform"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "cookpad",
+  "name": "Cookpad",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 20000000,
+  "salaryMax": 20000000
+ },
+ {
+  "slug": "dinii",
+  "name": "Dinii",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "TypeScript",
+   "React",
+   "React Native",
+   "AWS",
+   "GCP"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 9000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "dmm-eikaiwa",
+  "name": "DMM Eikaiwa",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "devops"
+  ],
+  "tech": [
+   "Ruby",
+   "Rails",
+   "AWS",
+   "Kubernetes"
+  ],
+  "cities": [
+   "Minato-ku"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 12000000
+ },
+ {
+  "slug": "eighty-days",
+  "name": "Eighty Days",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "frontend"
+  ],
+  "tech": [
+   "React",
+   "TypeScript",
+   "JavaScript",
+   "Node.js"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 5000000,
+  "salaryMax": 6000000
+ },
+ {
+  "slug": "komodo",
+  "name": "KOMODO",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "AWS",
+   "GCP",
+   "Azure",
+   "BigQuery"
+  ],
+  "cities": [
+   "Chiyoda-ku"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "limina",
+  "name": "Limina",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Python",
+   "Django",
+   "FastAPI",
+   "AWS",
+   "Docker"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "mode",
+  "name": "MODE",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [],
+  "cities": [
+   "Chuo-ku"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "money-forward-in-japan",
+  "name": "Money Forward in Japan",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "React",
+   "Kotlin",
+   "AWS",
+   "Kubernetes",
+   "Terraform"
+  ],
+  "cities": [
+   "Nagoya"
+  ],
+  "salaryMin": 10000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "octopus-energy",
+  "name": "Octopus Energy",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "omakase-ai",
+  "name": "Omakase.ai",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "fullstack"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Vue",
+   "Next.js",
+   "Node.js"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "piece",
+  "name": "Piece",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "fullstack"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "React Native",
+   "Vue",
+   "Angular",
+   "Node.js"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 9000000,
+  "salaryMax": 12000000
+ },
+ {
+  "slug": "pubtex",
+  "name": "PubteX",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "TypeScript",
+   "React",
+   "Python",
+   "FastAPI",
+   "AWS",
+   "GCP"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 12000000
+ },
+ {
+  "slug": "recursive",
+  "name": "Recursive",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "Go",
+   "Python",
+   "Java",
+   "C++",
+   "Rust",
+   "AWS"
+  ],
+  "cities": [
+   "Shibuya-ku"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "rokken",
+  "name": "Rokken",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "devops"
+  ],
+  "tech": [
+   "Python",
+   "Kubernetes",
+   "Docker",
+   "PostgreSQL"
+  ],
+  "cities": [
+   "Osaka"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 9500000
+ },
+ {
+  "slug": "sakana-ai",
+  "name": "Sakana AI",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "other"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Next.js",
+   "Python",
+   "Docker",
+   "LLM"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "scoville",
+  "name": "Scoville",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "backend"
+  ],
+  "tech": [
+   "Ruby",
+   "Rails",
+   "TypeScript",
+   "JavaScript",
+   "AWS",
+   "Docker"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 9000000,
+  "salaryMax": 13000000
+ },
+ {
+  "slug": "starley",
+  "name": "Starley",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "LLM"
+  ],
+  "cities": [
+   "Minato-ku"
+  ],
+  "salaryMin": 9000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "wovn",
+  "name": "WOVN",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "fullstack"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React Native",
+   "Vue",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Minato-ku"
+  ],
+  "salaryMin": 7080000,
+  "salaryMax": 9600000
+ }
+]
