@@ -1,4 +1,5 @@
 name: Daily data update
+# Crawls every source, commits data/, then deploys the dashboard.
 
 on:
   schedule:
