@@ -23,7 +23,7 @@ export function FiltersPanel({ jobs, companies, filters: f, setFilters, onExport
   const fileRef = useRef<HTMLInputElement>(null);
 
   // Options come from the data, most common first.
-  const { techs, cities, cats } = useMemo(() => {
+  const { techs, cities, cats, sources } = useMemo(() => {
     const count = (vals: string[]) => {
       const c: Record<string, number> = {};
       vals.forEach((v) => (c[v] = (c[v] ?? 0) + 1));
@@ -34,6 +34,7 @@ export function FiltersPanel({ jobs, companies, filters: f, setFilters, onExport
       techs: count(open.flatMap((j) => j.tech)),
       cities: count(open.flatMap((j) => (j.city ? [j.city] : []))),
       cats: count(open.map((j) => j.category)) as Category[],
+      sources: count(open.flatMap((j) => j.sources.map((s) => s.source))) as SourceId[],
     };
   }, [jobs]);
 
@@ -134,7 +135,7 @@ export function FiltersPanel({ jobs, companies, filters: f, setFilters, onExport
 
       <Group label="Source">
         <div className="chips">
-          {(Object.keys(SOURCE_NAMES) as SourceId[]).map((s) => (
+          {sources.map((s) => (
             <Chip key={s} on={f.sources.includes(s)} onClick={() => set({ sources: toggleIn(f.sources, s) })}>{SOURCE_NAMES[s]}</Chip>
           ))}
         </div>

@@ -1,6 +1,6 @@
 import pytest
 
-from crawler.normalize.fields import classify, normalize_title, parse_remote
+from crawler.normalize.fields import classify, clean_company, normalize_city, normalize_title, parse_remote
 from crawler.normalize.japanese import parse_japanese
 from crawler.normalize.salary import parse_salary
 from crawler.normalize.tech import extract_tech
@@ -54,7 +54,7 @@ def test_extract_tech_maps_aliases_and_avoids_java_in_javascript():
     ("Site Reliability Engineer", [], "devops"),
     ("iOS Engineer", [], "mobile"),
     ("Software Engineer", ["Frontend"], "frontend"),
-    ("Product Designer", [], "other"),
+    ("Product Designer", [], "product"),
 ])
 def test_classify(title, tags, expected):
     assert classify(title, tags) == expected
@@ -74,3 +74,36 @@ def test_parse_remote(text, expected):
 def test_normalize_title_ignores_brackets_and_case():
     assert normalize_title("Senior Backend Engineer (Go) [Tokyo]") == normalize_title("senior backend engineer")
     assert normalize_title("Sr. Backend Engineer") == normalize_title("Senior Backend Engineer")
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("Japanese: Not Required 👍 English: Business Level", "none"),
+    ("Japanese: Business Level English: Not Required", "N2"),
+])
+def test_parse_japanese_japan_dev_labels(text, expected):
+    assert parse_japanese(text) == expected
+
+
+@pytest.mark.parametrize("title,tech,expected", [
+    ("Senior Software Engineer", ["Go", "AWS"], "backend"),
+    ("Software Engineer", ["React", "TypeScript"], "frontend"),
+    ("Software Engineer", ["React", "Python"], "fullstack"),
+    ("Robotics Simulation Engineer", ["Python"], "embedded"),
+    ("Lead Product Designer (UI/UX)", [], "product"),
+    ("MLOps Engineer", [], "ml"),
+    ("HR Manager", [], "other"),
+])
+def test_classify_with_tech_fallback(title, tech, expected):
+    assert classify(title, [], tech) == expected
+
+
+@pytest.mark.parametrize("raw,expected", [
+    ("Minato-ku", "Tokyo"), ("Minatoku", "Tokyo"), ("Chiyoda City", "Tokyo"), ("Bunkyo-ku, Tokyo", "Tokyo"),
+    ("Musashino-shi", "Tokyo"), ("Remote", None), ("Other", None), ("Fukuoka", "Fukuoka"), (None, None),
+])
+def test_normalize_city(raw, expected):
+    assert normalize_city(raw) == expected
+
+
+def test_clean_company_drops_parenthetical():
+    assert clean_company("AI Robot Association (AIRoA)") == "AI Robot Association"

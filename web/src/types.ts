@@ -3,7 +3,7 @@
 export type SourceId = 'tokyodev' | 'japandev' | 'gaijinpot';
 export type Category =
   | 'backend' | 'frontend' | 'fullstack' | 'mobile' | 'ml' | 'data'
-  | 'devops' | 'qa' | 'security' | 'em' | 'other';
+  | 'devops' | 'qa' | 'security' | 'em' | 'product' | 'embedded' | 'other';
 export type JapaneseLevel = 'none' | 'basic' | 'N3' | 'N2' | 'N1' | 'unknown';
 export type Remote = 'full' | 'partial' | 'none' | 'unknown';
 
@@ -66,7 +66,7 @@ export const SOURCE_NAMES: Record<SourceId, string> = {
 export const CATEGORY_NAMES: Record<Category, string> = {
   backend: 'Backend', frontend: 'Frontend', fullstack: 'Fullstack', mobile: 'Mobile',
   ml: 'ML / AI', data: 'Data', devops: 'DevOps / SRE', qa: 'QA', security: 'Security',
-  em: 'Manager', other: 'Other',
+  em: 'Manager', product: 'Product / Design', embedded: 'Robotics / Embedded', other: 'Other',
 };
 
 export const JAPANESE_NAMES: Record<JapaneseLevel, string> = {

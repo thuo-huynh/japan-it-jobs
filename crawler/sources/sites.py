@@ -23,13 +23,14 @@ def _crawl_details(
     source: SourceId,
     urls: list[str],
     company_slug_of: Callable[[str], str | None],
+    tags_of: Callable[[str], list[str]] = lambda html: [],
 ) -> list[RawJob]:
     jobs: list[RawJob] = []
     for i, url in enumerate(urls[:MAX_JOBS_PER_SOURCE]):
         html = fetcher.get(url, sample=i < 2)
         if html is None:
             continue
-        job = parse_detail(source, url, html, company_slug_of(url))
+        job = parse_detail(source, url, html, company_slug_of(url), tags_of(html))
         if job:
             jobs.append(job)
     log.info("%s: %d postings parsed from %d urls", source, len(jobs), min(len(urls), MAX_JOBS_PER_SOURCE))
@@ -67,6 +68,15 @@ JAPANDEV = "https://japan-dev.com"
 _JAPANDEV_JOB = r"^/jobs/[^/]+/[^/]+$"
 
 
+def japandev_tags(html: str) -> list[str]:
+    """Japan Dev links each posting to skill pages such as /sql-jobs-in-japan."""
+    tags = []
+    for slug in re.findall(r'href="/([a-z0-9-]+)-jobs-in-japan"', html):
+        if slug not in ("engineering", "remote", "english"):
+            tags.append(slug.replace("-", " ").upper() if len(slug) <= 3 else slug.replace("-", " ").title())
+    return list(dict.fromkeys(tags))
+
+
 def crawl_japandev() -> list[RawJob]:
     f = Fetcher(JAPANDEV, "japandev")
     try:
@@ -89,7 +99,7 @@ def crawl_japandev() -> list[RawJob]:
         if not urls:
             raise RuntimeError("Japan Dev: no job URLs in sitemap or listing")
         urls = list(dict.fromkeys(u.rstrip("/") for u in urls))
-        return _crawl_details(f, "japandev", urls, lambda u: urlparse(u).path.split("/")[2])
+        return _crawl_details(f, "japandev", urls, lambda u: urlparse(u).path.split("/")[2], japandev_tags)
     finally:
         f.close()
 
@@ -125,8 +135,9 @@ def crawl_gaijinpot() -> list[RawJob]:
         f.close()
 
 
+# GaijinPot is not registered: its site sits behind Akamai Bot Manager, which
+# refuses automated clients (checked 2026-12-14). The adapter is kept for reference.
 ADAPTERS: dict[SourceId, Callable[[], list[RawJob]]] = {
     "tokyodev": crawl_tokyodev,
     "japandev": crawl_japandev,
-    "gaijinpot": crawl_gaijinpot,
 }

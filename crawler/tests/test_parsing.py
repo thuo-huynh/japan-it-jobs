@@ -53,3 +53,41 @@ def test_find_links_matches_pattern_and_dedupes():
     html = '<a href="/companies/a/jobs/x">1</a><a href="/companies/a/jobs/x?ref=1">2</a><a href="/about">3</a>'
     assert find_links(html, "https://www.tokyodev.com", r"^/companies/[^/]+/jobs/[^/]+$") == [
         "https://www.tokyodev.com/companies/a/jobs/x"]
+
+
+from pathlib import Path
+
+from crawler.merge import normalize
+from datetime import date
+
+FIXTURES = Path(__file__).parent / "fixtures"
+
+
+def test_real_tokyodev_page():
+    html = (FIXTURES / "tokyodev_job.html").read_text()
+    raw = parse_detail("tokyodev", "https://www.tokyodev.com/companies/scoville/jobs/x", html, "scoville")
+    job = normalize(raw, date(2026, 12, 14))
+    assert (job.title, job.company) == ("Experienced Ruby on Rails Engineer", "Scoville")
+    assert (job.salaryMin, job.salaryMax) == (9_000_000, 13_000_000)
+    assert job.japanese == "N2"  # "Business Japanese" in the header, not the "Japanese lessons" perk
+    assert job.remote == "full"
+    assert job.applyFromAbroad is True
+    assert job.city == "Tokyo"
+    assert job.category == "backend"
+    assert "Ruby" in job.tech and "Rails" in job.tech
+
+
+def test_real_japandev_page():
+    html = (FIXTURES / "japandev_job.html").read_text()
+    from crawler.sources.sites import japandev_tags
+    raw = parse_detail("japandev", "https://japan-dev.com/jobs/ai-robot-association/x", html, "ai-robot-association",
+                       tags=japandev_tags(html))
+    job = normalize(raw, date(2026, 12, 14))
+    assert job.company == "AI Robot Association"
+    assert (job.salaryMin, job.salaryMax) == (6_000_000, 20_000_000)
+    assert job.japanese == "none"
+    assert job.remote == "partial"
+    assert job.applyFromAbroad is True
+    assert job.category == "ml"
+    assert "SQL" in raw.tags
+    assert {"AWS", "PyTorch"} <= set(job.tech)

@@ -13,7 +13,7 @@ from pydantic import BaseModel, Field
 SourceId = Literal["tokyodev", "japandev", "gaijinpot"]
 Category = Literal[
     "backend", "frontend", "fullstack", "mobile", "ml", "data",
-    "devops", "qa", "security", "em", "other",
+    "devops", "qa", "security", "em", "product", "embedded", "other",
 ]
 JapaneseLevel = Literal["none", "basic", "N3", "N2", "N1", "unknown"]
 Remote = Literal["full", "partial", "none", "unknown"]

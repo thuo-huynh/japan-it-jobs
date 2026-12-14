@@ -15,8 +15,10 @@ from crawler.sources.base import (
     salary_snippet, soup_of,
 )
 
+FACTS_CHARS = 800
+
 _JP_SNIPPET = re.compile(
-    r"(no japanese[^.]{0,40}|japanese[^.]{0,60}|\bN[1-5]\b[^.]{0,20}|日本語[^。]{0,30})", re.I,
+    r"(no japanese[^.]{0,40}|japanese\s*:?\s*not required|japanese[^.]{0,60}|\bN[1-5]\b[^.]{0,20}|日本語[^。]{0,30})", re.I,
 )
 _REMOTE_SNIPPET = re.compile(r"((fully|partial(ly)?|full|no|hybrid)[\s-]remote[^.]{0,40}|remote[^.]{0,40}|on-?site[^.]{0,20})", re.I)
 
@@ -51,8 +53,11 @@ def parse_detail(
     if not title or not company:
         return None
 
-    jp = _JP_SNIPPET.search(text)
-    remote = _REMOTE_SNIPPET.search(text)
+    # Boards show the key facts (salary, Japanese, remote) near the top of the page;
+    # the description further down often mentions "Japanese is a plus" and the like.
+    facts = text[:FACTS_CHARS]
+    jp = _JP_SNIPPET.search(facts) or _JP_SNIPPET.search(text)
+    remote = _REMOTE_SNIPPET.search(facts) or _REMOTE_SNIPPET.search(text)
     description = fields.get("text") or text
 
     return RawJob(
@@ -63,10 +68,10 @@ def parse_detail(
         company_slug=company_slug,
         logo_url=fields.get("logo_url"),
         city=fields.get("city"),
-        salary_text=fields.get("salary_text") or salary_snippet(text),
+        salary_text=fields.get("salary_text") or salary_snippet(facts) or salary_snippet(text),
         japanese_text=jp.group(0) if jp else None,
         remote_text=fields.get("remote_text") or (remote.group(0) if remote else None),
-        apply_from_abroad=abroad_flag(text),
+        apply_from_abroad=abroad_flag(facts) if abroad_flag(facts) is not None else abroad_flag(text),
         tags=tags or [],
         posted_at=fields.get("posted_at") or posted_date(text),
         text=description[:8000],

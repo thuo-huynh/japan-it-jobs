@@ -8,7 +8,7 @@ from crawler.models import JapaneseLevel
 
 _RULES: list[tuple[re.Pattern[str], JapaneseLevel]] = [
     # "No Japanese required" must win over "Japanese" appearing anywhere.
-    (re.compile(r"no\s+japanese|japanese\s+(is\s+)?not\s+required|japanese\s*:\s*none|日本語不要", re.I), "none"),
+    (re.compile(r"no\s+japanese|japanese\s*:?\s*(is\s+)?not\s+required|japanese\s*:\s*none|日本語不要", re.I), "none"),
     (re.compile(r"\bN1\b|native(\s+level)?\s+japanese|japanese\s*[:(]?\s*native|fluent\s+japanese|japanese\s*[:(]?\s*fluent", re.I), "N1"),
     (re.compile(r"\bN2\b|business(\s+level)?\s+japanese|japanese\s*[:(]?\s*business|japanese\s+required", re.I), "N2"),
     (re.compile(r"\bN3\b|conversational\s+japanese|japanese\s*[:(]?\s*conversational|daily\s+conversation", re.I), "N3"),

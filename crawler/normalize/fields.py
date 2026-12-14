@@ -8,9 +8,11 @@ import unicodedata
 from crawler.models import Category, Remote
 
 _CATEGORY_RULES: list[tuple[Category, str]] = [
-    ("em", r"engineering manager|\bem\b|head of engineering|\bvpo?e\b|\bcto\b|tech(nical)? lead manager"),
+    ("em", r"engineering manager|\bem\b|head of engineering|\bvpo?e\b|\bcto\b|tech(nical)? lead manager|management track|engineering team lead"),
+    ("product", r"product (manager|designer|owner)|\bui/?ux\b|designer|program manager|\bcpo\b"),
     ("security", r"security|secops|penetration"),
-    ("ml", r"machine learning|\bml\b|\bai\b|deep learning|computer vision|\bnlp\b|\bllm"),
+    ("ml", r"machine learning|\bml\b|mlops|\bai\b|deep learning|computer vision|\bnlp\b|\bllm|research scientist|data scientist"),
+    ("embedded", r"robotics?|embedded|firmware|electrical|hardware|\bfpga\b|automotive|control engineer"),
     ("data", r"data (engineer|scientist|analyst|platform)|analytics engineer|\bbi\b"),
     ("devops", r"\bsre\b|site reliability|devops|infrastructure|platform engineer|cloud engineer"),
     ("qa", r"\bqa\b|quality assurance|\bsdet\b|test automation|tester"),
@@ -21,12 +23,29 @@ _CATEGORY_RULES: list[tuple[Category, str]] = [
 ]
 
 
-def classify(title: str, tags: list[str]) -> Category:
-    """Title wins over tags: a 'Backend' tag on an EM job is still an EM job."""
+_FRONTEND_TECH = {"React", "Vue", "Angular", "Next.js"}
+_MOBILE_TECH = {"iOS", "Android", "Swift", "Flutter", "React Native"}
+_BACKEND_TECH = {"Go", "Ruby", "Rails", "Java", "Kotlin", "Scala", "PHP", "Laravel", "C#", "Rust", "Elixir", "Django", "FastAPI", "Node.js", "Python"}
+
+
+def classify(title: str, tags: list[str], tech: list[str] | None = None) -> Category:
+    """Title wins over tags: a 'Backend' tag on an EM job is still an EM job.
+    A generic 'Software Engineer' falls back to the tech it lists."""
     for text in (title, " ".join(tags)):
         for category, pattern in _CATEGORY_RULES:
             if re.search(pattern, text, re.I):
                 return category
+    tech_set = set(tech or [])
+    if re.search(r"engineer|developer|programmer", title, re.I) and tech_set:
+        front, mobile, back = tech_set & _FRONTEND_TECH, tech_set & _MOBILE_TECH, tech_set & _BACKEND_TECH
+        if mobile and not back:
+            return "mobile"
+        if front and back:
+            return "fullstack"
+        if front:
+            return "frontend"
+        if back:
+            return "backend"
     return "other"
 
 
@@ -46,6 +65,30 @@ def parse_remote(text: str | None) -> Remote:
 
 
 CITIES = ["Tokyo", "Osaka", "Kyoto", "Fukuoka", "Nagoya", "Yokohama", "Sapporo", "Sendai", "Kobe", "Okinawa"]
+
+
+TOKYO_WARDS = [
+    "Adachi", "Arakawa", "Bunkyo", "Chiyoda", "Chuo", "Edogawa", "Itabashi", "Katsushika", "Kita",
+    "Koto", "Meguro", "Minato", "Nakano", "Nerima", "Ota", "Setagaya", "Shibuya", "Shinagawa",
+    "Shinjuku", "Suginami", "Sumida", "Taito", "Toshima",
+]
+_WARD = re.compile(rf"^({'|'.join(TOKYO_WARDS)})(-?ku| city| ward)?$", re.I)
+_TOKYO_CITIES = re.compile(r"^(musashino|mitaka|chofu|tachikawa|hachioji|machida|fuchu)(-?shi| city)?$", re.I)
+
+
+def normalize_city(city: str | None) -> str | None:
+    """'Minato-ku', 'Minatoku', 'Chiyoda City' -> 'Tokyo'. Unknown values pass through."""
+    if not city:
+        return None
+    c = city.strip().split(",")[0].strip()
+    if c.lower() in ("remote", "other", "anywhere", "japan", ""):
+        return None
+    if _WARD.match(c) or _TOKYO_CITIES.match(c) or "tokyo" in city.lower():
+        return "Tokyo"
+    for known in CITIES:
+        if known.lower() in city.lower():
+            return known
+    return c
 
 
 def find_city(*texts: str | None) -> str | None:
@@ -83,5 +126,8 @@ def normalize_title(title: str) -> str:
 
 
 def clean_company(name: str) -> str:
+    """'AI Robot Association (AIRoA)' and 'Sakura Pay Inc.' -> bare names, so the
+    same company on two boards gets one slug."""
+    name = re.sub(r"\s*[(（].*?[)）]", " ", name)
     name = re.sub(r"\b(inc|co|ltd|llc|k\.?k)\b\.?|株式会社|,", " ", name, flags=re.I)
     return re.sub(r"\s+", " ", name).strip(" .")

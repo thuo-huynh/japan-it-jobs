@@ -127,10 +127,13 @@ def meta_content(soup: BeautifulSoup, prop: str) -> str | None:
 
 
 def main_text(soup: BeautifulSoup) -> str:
-    """Visible text of the main content, without nav/footer/related-job lists."""
-    for tag in soup(["script", "style", "noscript", "nav", "footer", "header", "svg"]):
+    """Visible text of the main content. A <header> inside <main> is kept: job
+    boards put the key facts (salary, Japanese level, remote) there."""
+    for tag in soup(["script", "style", "noscript", "svg"]):
         tag.decompose()
     root = soup.find("main") or soup.find("article") or soup.body or soup
+    for tag in root.find_all(["nav", "footer"]):
+        tag.decompose()
     return re.sub(r"\s+", " ", root.get_text(" ", strip=True))
 
 
@@ -170,7 +173,7 @@ def posted_date(text: str) -> date | None:
 
 def abroad_flag(text: str) -> bool | None:
     t = text.lower()
-    if re.search(r"apply from abroad|applications? from (abroad|anywhere|overseas)|visa sponsorship (is )?(available|provided|supported)|relocat(e|ion) to japan", t):
+    if re.search(r"apply from (abroad|anywhere)|applications? from (abroad|anywhere|overseas)|visa sponsorship (is )?(available|provided|supported)|relocat(e|ion) to japan", t):
         return True
     if re.search(r"(japan )?residents only|must (currently )?(live|reside) in japan|only (candidates|applicants) (living|residing|based) in japan", t):
         return False

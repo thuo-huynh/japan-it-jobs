@@ -7,7 +7,7 @@ from datetime import date, timedelta
 
 from crawler.models import Company, Job, RawJob, SourceId, SourceLink
 from crawler.normalize.fields import (
-    classify, clean_company, find_city, normalize_title, parse_remote, slugify,
+    classify, clean_company, find_city, normalize_city, normalize_title, parse_remote, slugify,
 )
 from crawler.normalize.japanese import parse_japanese
 from crawler.normalize.salary import parse_salary
@@ -24,19 +24,20 @@ def normalize(raw: RawJob, today: date) -> Job:
     company = clean_company(raw.company) or raw.company
     slug = slugify(company)
     lo, hi = parse_salary(raw.salary_text)
+    tech = extract_tech(raw.tags, raw.title, raw.text)
     return Job(
         id=job_key(slug, raw.title),
         title=raw.title.strip(),
         company=company,
         companySlug=slug,
-        category=classify(raw.title, raw.tags),
-        tech=extract_tech(raw.tags, raw.title, raw.text),
+        category=classify(raw.title, raw.tags, tech),
+        tech=tech,
         japanese=parse_japanese(raw.japanese_text, " ".join(raw.tags), raw.text[:4000]),
         salaryMin=lo,
         salaryMax=hi,
         remote=parse_remote(raw.remote_text),
         applyFromAbroad=raw.apply_from_abroad,
-        city=raw.city or find_city(raw.title, raw.text[:2000]),
+        city=normalize_city(raw.city) or find_city(raw.title, raw.text[:2000]),
         sources=[SourceLink(source=raw.source, url=raw.url)],
         postedAt=raw.posted_at,
         firstSeen=today,

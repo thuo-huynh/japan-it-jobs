@@ -2,7 +2,7 @@
 
 A personal dashboard of IT jobs in Japan, refreshed every morning by GitHub Actions.
 
-- **Crawler** (`crawler/`, Python 3.12): one adapter per job board (TokyoDev, Japan Dev, GaijinPot IT).
+- **Crawler** (`crawler/`, Python 3.12): one adapter per job board (TokyoDev, Japan Dev). GaijinPot blocks automated clients, so it is not crawled.
   It stores only metadata and a link to the original posting, never the full description.
 - **Data** (`data/`): `jobs.json`, `companies.json`, `meta.json`, committed daily by the bot as
   `chore: daily data update`. Git history doubles as the data history.
