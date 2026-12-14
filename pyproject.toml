@@ -1,0 +1,19 @@
+[project]
+name = "japan-it-jobs-crawler"
+version = "0.1.0"
+description = "Daily crawler for IT jobs in Japan"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "pydantic>=2.7",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["crawler/tests"]
