@@ -91,3 +91,17 @@ def test_real_japandev_page():
     assert job.category == "ml"
     assert "SQL" in raw.tags
     assert {"AWS", "PyTorch"} <= set(job.tech)
+
+
+def test_visa_support_from_real_pages():
+    for name, slug in (("tokyodev_job.html", "scoville"), ("japandev_job.html", "ai-robot-association")):
+        raw = parse_detail("tokyodev", "https://x/y", (FIXTURES / name).read_text(), slug)
+        assert raw.visa_support is True, name
+
+
+def test_visa_flag_rules():
+    from crawler.sources.base import visa_flag
+    assert visa_flag("Japan residents only", "We are unable to sponsor visas.") is False
+    assert visa_flag("", "Candidates must already hold a valid work visa.") is False
+    assert visa_flag("", "We provide visa support and relocation assistance.") is True
+    assert visa_flag("", "Nothing about it") is None

@@ -34,6 +34,7 @@ class RawJob(BaseModel):
     japanese_text: str | None = None
     remote_text: str | None = None
     apply_from_abroad: bool | None = None
+    visa_support: bool | None = None
     tags: list[str] = Field(default_factory=list)
     posted_at: date | None = None
     # Description text, used only to infer tech/level. Never written to disk.
@@ -57,6 +58,8 @@ class Job(BaseModel):
     salaryMax: int | None
     remote: Remote
     applyFromAbroad: bool | None
+    # Employer sponsors the work visa (COE) / helps relocate to Japan.
+    visaSupport: bool | None = None
     city: str | None
     country: Literal["JP", "VN"] = "JP"
     sources: list[SourceLink]

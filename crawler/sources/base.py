@@ -173,7 +173,7 @@ def posted_date(text: str) -> date | None:
 
 def abroad_flag(text: str) -> bool | None:
     t = text.lower()
-    if re.search(r"apply from (abroad|anywhere)|applications? from (abroad|anywhere|overseas)|visa sponsorship (is )?(available|provided|supported)|relocat(e|ion) to japan", t):
+    if re.search(r"apply from (abroad|anywhere|overseas)|applications? from (abroad|anywhere|overseas)", t):
         return True
     if re.search(r"(japan )?residents only|must (currently )?(live|reside) in japan|only (candidates|applicants) (living|residing|based) in japan", t):
         return False
@@ -210,3 +210,28 @@ def ld_fields(ld: dict) -> dict:
     desc = ld.get("description") or ""
     out["text"] = re.sub(r"\s+", " ", soup_of(desc).get_text(" ", strip=True)) if desc else ""
     return {k: v for k, v in out.items() if v}
+
+
+_VISA_NO = re.compile(
+    r"no visa sponsorship|(not|unable to|cannot|can't|do not|don't) (provide |offer )?(visa )?sponsor"
+    r"|must (already )?(have|hold) (a )?(valid )?(japanese )?(work )?visa|valid (japanese )?work visa (is )?required"
+    r"|visa sponsorship (is )?not (available|provided|supported)",
+    re.I,
+)
+_VISA_YES = re.compile(
+    r"relocat(e|ion) to japan|visa sponsorship (is )?(available|provided|supported|offered)"
+    r"|(we|will) (can )?sponsor (your |a |work )?visa|visa support|support (for )?(your )?visa|sponsor(ing)? visas"
+    r"|certificate of eligibility",
+    re.I,
+)
+
+
+def visa_flag(facts: str, text: str) -> bool | None:
+    """Will the employer sponsor a work visa (COE) and help with the move?
+    The facts block decides when it says so; otherwise the description."""
+    for chunk in (facts, text):
+        if _VISA_NO.search(chunk):
+            return False
+        if _VISA_YES.search(chunk):
+            return True
+    return None

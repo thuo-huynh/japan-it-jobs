@@ -11,7 +11,7 @@ import re
 from crawler.models import RawJob, SourceId
 from crawler.normalize.fields import titleize_slug
 from crawler.sources.base import (
-    abroad_flag, job_posting_ld, ld_fields, main_text, meta_content, posted_date,
+    abroad_flag, visa_flag, job_posting_ld, ld_fields, main_text, meta_content, posted_date,
     salary_snippet, soup_of,
 )
 
@@ -72,6 +72,7 @@ def parse_detail(
         japanese_text=jp.group(0) if jp else None,
         remote_text=fields.get("remote_text") or (remote.group(0) if remote else None),
         apply_from_abroad=abroad_flag(facts) if abroad_flag(facts) is not None else abroad_flag(text),
+        visa_support=visa_flag(facts, text),
         tags=tags or [],
         posted_at=fields.get("posted_at") or posted_date(text),
         text=description[:8000],

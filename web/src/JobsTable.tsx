@@ -76,6 +76,8 @@ export function JobsTable({ jobs, marks, toggle, today, filters, setFilters, onC
                       {j.city ?? 'Japan'}
                       <span>{REMOTE_NAMES[j.remote]}</span>
                       {j.applyFromAbroad != null && <span>{j.applyFromAbroad ? 'Apply from abroad' : 'Japan residents only'}</span>}
+                      {j.visaSupport === true && <span className="visa">Visa sponsor</span>}
+                      {j.visaSupport === false && <span>No visa sponsorship</span>}
                     </div>
                   </td>
                   <td className="num">

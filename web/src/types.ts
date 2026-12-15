@@ -19,6 +19,8 @@ export interface Job {
   salaryMax: number | null;
   remote: Remote;
   applyFromAbroad: boolean | null;
+  /** Employer sponsors the work visa (COE) and helps with relocation. */
+  visaSupport?: boolean | null;
   city: string | null;
   country: 'JP' | 'VN';
   sources: { source: SourceId; url: string }[];

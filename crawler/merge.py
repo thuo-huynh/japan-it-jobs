@@ -37,6 +37,7 @@ def normalize(raw: RawJob, today: date) -> Job:
         salaryMax=hi,
         remote=parse_remote(raw.remote_text),
         applyFromAbroad=raw.apply_from_abroad,
+        visaSupport=raw.visa_support,
         city=normalize_city(raw.city) or find_city(raw.title, raw.text[:2000]),
         sources=[SourceLink(source=raw.source, url=raw.url)],
         postedAt=raw.posted_at,

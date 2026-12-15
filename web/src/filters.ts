@@ -15,6 +15,7 @@ export interface Filters {
   hideNoSalary: boolean;
   remote: Remote | 'any';
   abroad: boolean;
+  visa: boolean;
   cities: string[];
   companies: string[];
   sources: SourceId[];
@@ -27,7 +28,7 @@ export interface Filters {
 
 export const DEFAULT_FILTERS: Filters = {
   q: '', cats: [], tech: [], jp: 5, minSalary: 0, hideNoSalary: false, remote: 'any',
-  abroad: false, cities: [], companies: [], sources: [], newWithin: 0, mark: 'all',
+  abroad: false, visa: false, cities: [], companies: [], sources: [], newWithin: 0, mark: 'all',
   showHidden: false, showClosed: false, sort: 'newest',
 };
 
@@ -48,6 +49,7 @@ export function filtersFromQuery(search: string): Filters {
   f.newWithin = num('new', f.newWithin);
   f.hideNoSalary = p.get('nosalary') === 'hide';
   f.abroad = p.get('abroad') === '1';
+  f.visa = p.get('visa') === '1';
   f.showHidden = p.get('hidden') === '1';
   f.showClosed = p.get('closed') === '1';
   const remote = p.get('remote');
@@ -68,6 +70,7 @@ export function filtersToQuery(f: Filters): string {
   if (f.hideNoSalary) p.set('nosalary', 'hide');
   if (f.remote !== 'any') p.set('remote', f.remote);
   if (f.abroad) p.set('abroad', '1');
+  if (f.visa) p.set('visa', '1');
   if (f.newWithin) p.set('new', String(f.newWithin));
   if (f.mark !== 'all') p.set('mark', f.mark);
   if (f.showHidden) p.set('hidden', '1');
@@ -101,6 +104,7 @@ export function applyFilters(jobs: Job[], f: Filters, marks: Marks, today: Date)
     }
     if (f.remote !== 'any' && j.remote !== f.remote) return false;
     if (f.abroad && j.applyFromAbroad !== true) return false;
+    if (f.visa && j.visaSupport !== true) return false;
     if (f.cities.length && !(j.city && f.cities.includes(j.city))) return false;
     if (f.companies.length && !f.companies.includes(j.companySlug)) return false;
     if (f.sources.length && !j.sources.some((s) => f.sources.includes(s.source))) return false;

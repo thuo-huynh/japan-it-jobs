@@ -53,6 +53,16 @@ export function FiltersPanel({ jobs, companies, filters: f, setFilters, onExport
         <button className="link" onClick={() => setFilters({ ...DEFAULT_FILTERS, sort: f.sort })}>Reset</button>
       </div>
 
+      <div className="preset">
+        <div className="preset-title">Moving from Vietnam?</div>
+        <p>Jobs you can apply to from abroad where the company sponsors your visa (COE) and helps you relocate.</p>
+        {f.abroad && f.visa ? (
+          <button className="chip on" onClick={() => set({ abroad: false, visa: false })}>Showing these jobs ×</button>
+        ) : (
+          <button className="chip" onClick={() => set({ abroad: true, visa: true })}>Show only these jobs</button>
+        )}
+      </div>
+
       <Group label="Search" htmlFor="q">
         <input id="q" className="input" value={f.q} onChange={(e) => set({ q: e.target.value })} placeholder="Title, company, tech" />
       </Group>
@@ -99,6 +109,7 @@ export function FiltersPanel({ jobs, companies, filters: f, setFilters, onExport
           ))}
         </div>
         <Check checked={f.abroad} onChange={(v) => set({ abroad: v })}>Apply from abroad only</Check>
+        <Check checked={f.visa} onChange={(v) => set({ visa: v })}>Visa sponsorship / relocation</Check>
       </Group>
 
       {cities.length > 0 && (
