@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-15T00:54+09:00",
+ "updatedAt": "2026-12-15T12:00+09:00",
  "sources": [
   {
    "id": "tokyodev",
    "ok": true,
    "lastRun": "2026-12-15",
    "lastSuccess": "2026-12-15",
-   "jobCount": 140,
+   "jobCount": 139,
    "consecutiveFailures": 0,
    "error": null
   },
@@ -23,9 +23,9 @@
  "history": [
   {
    "date": "2026-12-15",
-   "open": 318,
-   "new": 318,
-   "closed": 0
+   "open": 316,
+   "new": 316,
+   "closed": 4
   }
  ]
 }

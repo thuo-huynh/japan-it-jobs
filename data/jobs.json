@@ -20,6 +20,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -59,6 +60,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -94,6 +96,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -129,6 +132,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -168,6 +172,7 @@
   "salaryMax": 20000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -203,6 +208,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -250,6 +256,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -285,6 +292,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -324,6 +332,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -359,6 +368,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -394,6 +404,7 @@
   "salaryMax": 30000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -433,6 +444,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -468,6 +480,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -503,6 +516,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -529,6 +543,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -564,6 +579,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -599,6 +615,7 @@
   "salaryMax": 8500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -634,6 +651,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -669,6 +687,7 @@
   "salaryMax": 13000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -708,6 +727,7 @@
   "salaryMax": 13000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -747,6 +767,7 @@
   "salaryMax": 13000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -786,6 +807,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -821,6 +843,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -856,6 +879,7 @@
   "salaryMax": 20000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -891,6 +915,7 @@
   "salaryMax": 14000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -926,6 +951,7 @@
   "salaryMax": 20000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -957,6 +983,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -992,6 +1019,7 @@
   "salaryMax": 8000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -1031,6 +1059,7 @@
   "salaryMax": 7000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -1066,6 +1095,7 @@
   "salaryMax": 8000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -1101,6 +1131,7 @@
   "salaryMax": 8000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -1136,6 +1167,7 @@
   "salaryMax": 8000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -1171,6 +1203,7 @@
   "salaryMax": 8000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -1206,6 +1239,7 @@
   "salaryMax": 8000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -1241,6 +1275,7 @@
   "salaryMax": 8000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -1276,6 +1311,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1315,6 +1351,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1354,6 +1391,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1389,6 +1427,7 @@
   "salaryMax": 6000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1424,6 +1463,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1459,6 +1499,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1494,6 +1535,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1529,6 +1571,7 @@
   "salaryMax": 10080000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1564,6 +1607,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1599,6 +1643,7 @@
   "salaryMax": 13000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1634,6 +1679,7 @@
   "salaryMax": 14000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1669,6 +1715,7 @@
   "salaryMax": 14000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1704,6 +1751,7 @@
   "salaryMax": 13000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1739,6 +1787,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1778,6 +1827,7 @@
   "salaryMax": 10800000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1817,6 +1867,7 @@
   "salaryMax": 10080000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1845,6 +1896,7 @@
   "salaryMax": 10800000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1877,6 +1929,7 @@
   "salaryMax": 13080000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1912,6 +1965,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1940,6 +1994,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -1975,6 +2030,7 @@
   "salaryMax": 8520000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2014,6 +2070,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -2049,6 +2106,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2084,6 +2142,7 @@
   "salaryMax": 10200000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2119,6 +2178,7 @@
   "salaryMax": 20000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2154,6 +2214,7 @@
   "salaryMax": 20000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2189,6 +2250,7 @@
   "salaryMax": 40000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2224,6 +2286,7 @@
   "salaryMax": 16000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2259,6 +2322,7 @@
   "salaryMax": 16000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2285,6 +2349,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2320,6 +2385,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2354,6 +2420,7 @@
   "salaryMax": null,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2389,6 +2456,7 @@
   "salaryMax": 11000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2425,6 +2493,7 @@
   "salaryMax": 10500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2460,6 +2529,7 @@
   "salaryMax": 10500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2499,6 +2569,7 @@
   "salaryMax": 9300000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2538,6 +2609,7 @@
   "salaryMax": 12500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2577,6 +2649,7 @@
   "salaryMax": 12500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2607,6 +2680,7 @@
   "salaryMax": 16580000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2633,6 +2707,7 @@
   "salaryMax": 16580000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2668,6 +2743,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2703,6 +2779,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2742,6 +2819,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2777,6 +2855,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2812,6 +2891,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -2847,6 +2927,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2882,6 +2963,7 @@
   "salaryMax": 50000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2917,6 +2999,7 @@
   "salaryMax": 50000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2952,6 +3035,7 @@
   "salaryMax": 21000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -2987,6 +3071,7 @@
   "salaryMax": 21000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3022,6 +3107,7 @@
   "salaryMax": 20000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3057,6 +3143,7 @@
   "salaryMax": 21000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3092,6 +3179,7 @@
   "salaryMax": 21000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3127,6 +3215,7 @@
   "salaryMax": 21000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3162,6 +3251,7 @@
   "salaryMax": 21000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3197,6 +3287,7 @@
   "salaryMax": 21000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3232,6 +3323,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3271,6 +3363,7 @@
   "salaryMax": 8000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3310,6 +3403,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3349,6 +3443,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3384,6 +3479,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3419,6 +3515,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3454,6 +3551,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3489,6 +3587,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3524,6 +3623,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Fukuoka",
   "country": "JP",
   "sources": [
@@ -3559,6 +3659,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3594,6 +3695,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3629,6 +3731,7 @@
   "salaryMax": 11100000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3664,6 +3767,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3692,6 +3796,7 @@
   "salaryMax": 9000000,
   "remote": "none",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3722,6 +3827,7 @@
   "salaryMax": 8000000,
   "remote": "none",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3757,6 +3863,7 @@
   "salaryMax": 8000000,
   "remote": "none",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3796,6 +3903,7 @@
   "salaryMax": 9000000,
   "remote": "full",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3835,6 +3943,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3870,6 +3979,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3905,6 +4015,7 @@
   "salaryMax": 10400000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3944,6 +4055,7 @@
   "salaryMax": 14000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -3983,6 +4095,7 @@
   "salaryMax": 11000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4022,6 +4135,7 @@
   "salaryMax": 10400000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4061,6 +4175,7 @@
   "salaryMax": 10500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4108,6 +4223,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4143,6 +4259,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4178,6 +4295,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4217,6 +4335,7 @@
   "salaryMax": 14000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4252,6 +4371,7 @@
   "salaryMax": 11000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4280,6 +4400,7 @@
   "salaryMax": 17004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4315,6 +4436,7 @@
   "salaryMax": 9504000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4350,6 +4472,7 @@
   "salaryMax": 9504000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4385,6 +4508,7 @@
   "salaryMax": 21000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4424,6 +4548,7 @@
   "salaryMax": 11004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4463,6 +4588,7 @@
   "salaryMax": 11004000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4502,6 +4628,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4541,6 +4668,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4580,6 +4708,7 @@
   "salaryMax": 18000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4619,6 +4748,7 @@
   "salaryMax": 20004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4651,6 +4781,7 @@
   "salaryMax": 20004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4686,6 +4817,7 @@
   "salaryMax": 11000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4712,6 +4844,7 @@
   "salaryMax": 11000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4747,6 +4880,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4773,6 +4907,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4808,6 +4943,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4847,6 +4983,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4882,6 +5019,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4917,6 +5055,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4951,6 +5090,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -4986,6 +5126,7 @@
   "salaryMax": 11004000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5025,6 +5166,7 @@
   "salaryMax": 17004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5062,6 +5204,7 @@
   "salaryMax": 17004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5097,6 +5240,7 @@
   "salaryMax": 17004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5136,6 +5280,7 @@
   "salaryMax": 17004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5170,6 +5315,7 @@
   "salaryMax": 17004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5205,6 +5351,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5244,6 +5391,7 @@
   "salaryMax": 11004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5283,6 +5431,7 @@
   "salaryMax": 20004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5322,6 +5471,7 @@
   "salaryMax": 11004000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5335,41 +5485,6 @@
    }
   ],
   "postedAt": "2026-09-10",
-  "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-15",
-  "status": "open",
-  "closedAt": null
- },
- {
-  "id": "c92ae7e22c52",
-  "title": "Senior Quality Engineer, Workflow Platform, Nagoya",
-  "company": "Money Forward in Japan",
-  "companySlug": "money-forward-in-japan",
-  "category": "ml",
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby",
-   "Rails",
-   "Java"
-  ],
-  "japanese": "none",
-  "salaryMin": 10000000,
-  "salaryMax": 15000000,
-  "remote": "partial",
-  "applyFromAbroad": true,
-  "city": "Nagoya",
-  "country": "JP",
-  "sources": [
-   {
-    "source": "japandev",
-    "url": "https://japan-dev.com/jobs/money-forward/money-forward-staff-quality-engineer-workflow-platform-nagoya-w8wrbo"
-   }
-  ],
-  "postedAt": null,
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "status": "open",
@@ -5396,6 +5511,7 @@
   "salaryMax": 10000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -5431,6 +5547,7 @@
   "salaryMax": 13000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5466,6 +5583,7 @@
   "salaryMax": 11060000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5501,6 +5619,7 @@
   "salaryMax": 11060000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5536,6 +5655,7 @@
   "salaryMax": 12000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5575,6 +5695,7 @@
   "salaryMax": 11000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5610,6 +5731,7 @@
   "salaryMax": 10000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5645,6 +5767,7 @@
   "salaryMax": 8000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5680,6 +5803,7 @@
   "salaryMax": 13000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5715,10 +5839,11 @@
    "Java"
   ],
   "japanese": "none",
-  "salaryMin": 8000000,
+  "salaryMin": 9000000,
   "salaryMax": 12000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5750,10 +5875,11 @@
    "Java"
   ],
   "japanese": "none",
-  "salaryMin": 8000000,
+  "salaryMin": 9000000,
   "salaryMax": 12000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5789,6 +5915,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5824,6 +5951,7 @@
   "salaryMax": 14000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5863,6 +5991,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5898,6 +6027,7 @@
   "salaryMax": 7000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5933,6 +6063,7 @@
   "salaryMax": 10800000,
   "remote": "full",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5959,6 +6090,7 @@
   "salaryMax": 10800000,
   "remote": "full",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -5985,6 +6117,7 @@
   "salaryMax": 10800000,
   "remote": "full",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6020,6 +6153,7 @@
   "salaryMax": 10800000,
   "remote": "full",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6048,6 +6182,7 @@
   "salaryMax": 8400000,
   "remote": "full",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6083,6 +6218,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6122,6 +6258,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6157,6 +6294,7 @@
   "salaryMax": 6500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6192,6 +6330,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6227,6 +6366,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6262,6 +6402,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6301,6 +6442,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6356,6 +6498,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6399,6 +6542,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6438,6 +6582,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6485,6 +6630,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6524,6 +6670,7 @@
   "salaryMax": null,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -6559,6 +6706,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6594,6 +6742,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6633,6 +6782,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6672,6 +6822,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6707,6 +6858,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -6742,6 +6894,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -6777,6 +6930,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -6812,6 +6966,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -6845,6 +7000,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6876,6 +7032,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6907,6 +7064,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6942,6 +7100,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -6973,6 +7132,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7007,6 +7167,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7030,16 +7191,26 @@
   "tech": [
    "AWS",
    "GCP",
-   "Terraform"
+   "Terraform",
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python"
   ],
   "japanese": "none",
   "salaryMin": null,
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/paypay-securities/paypay-securities-cloud-infrastructure-engineer-lulkjk"
+   },
    {
     "source": "tokyodev",
     "url": "https://www.tokyodev.com/companies/paypay-securities/jobs/cloud-infrastructure-engineer"
@@ -7072,6 +7243,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7107,6 +7279,7 @@
   "salaryMax": 12000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7146,6 +7319,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7181,6 +7355,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7216,6 +7391,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7251,6 +7427,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7286,6 +7463,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7321,6 +7499,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7356,6 +7535,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7391,6 +7571,7 @@
   "salaryMax": 10000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -7426,6 +7607,7 @@
   "salaryMax": 10000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -7461,6 +7643,7 @@
   "salaryMax": 10000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -7496,6 +7679,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": null,
   "country": "JP",
   "sources": [
@@ -7535,6 +7719,7 @@
   "salaryMax": 8000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Okinawa",
   "country": "JP",
   "sources": [
@@ -7570,6 +7755,7 @@
   "salaryMax": 8000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Okinawa",
   "country": "JP",
   "sources": [
@@ -7605,6 +7791,7 @@
   "salaryMax": 7500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7640,6 +7827,7 @@
   "salaryMax": 13000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7675,6 +7863,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7714,6 +7903,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7749,6 +7939,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7788,6 +7979,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7827,6 +8019,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7866,6 +8059,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7905,6 +8099,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -7944,6 +8139,7 @@
   "salaryMax": 9500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Osaka",
   "country": "JP",
   "sources": [
@@ -7979,6 +8175,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8014,6 +8211,7 @@
   "salaryMax": 7500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8049,6 +8247,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8084,6 +8283,7 @@
   "salaryMax": 13000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8123,6 +8323,7 @@
   "salaryMax": 13000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8158,6 +8359,7 @@
   "salaryMax": 10000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8193,6 +8395,7 @@
   "salaryMax": 9000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8232,6 +8435,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8271,6 +8475,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8304,6 +8509,7 @@
   "salaryMax": 13000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8334,6 +8540,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8362,6 +8569,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8397,6 +8605,7 @@
   "salaryMax": 10000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8436,6 +8645,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8471,6 +8681,7 @@
   "salaryMax": 8000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8480,41 +8691,6 @@
    }
   ],
   "postedAt": "2026-08-17",
-  "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-15",
-  "status": "open",
-  "closedAt": null
- },
- {
-  "id": "32864bcaaba8",
-  "title": "Machine Learning Engineer",
-  "company": "Telexistence",
-  "companySlug": "telexistence",
-  "category": "ml",
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby",
-   "Rails",
-   "Java"
-  ],
-  "japanese": "none",
-  "salaryMin": 6000000,
-  "salaryMax": 15000000,
-  "remote": "partial",
-  "applyFromAbroad": true,
-  "city": "Tokyo",
-  "country": "JP",
-  "sources": [
-   {
-    "source": "japandev",
-    "url": "https://japan-dev.com/jobs/telexistence/telexistence-machine-learning-engineer-h9fg85"
-   }
-  ],
-  "postedAt": "2026-12-10",
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "status": "open",
@@ -8541,6 +8717,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8575,6 +8752,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8606,6 +8784,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8641,6 +8820,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8680,6 +8860,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8719,6 +8900,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8758,6 +8940,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8791,6 +8974,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8826,6 +9010,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8861,6 +9046,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8874,6 +9060,42 @@
    }
   ],
   "postedAt": "2026-09-14",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": "open",
+  "closedAt": null
+ },
+ {
+  "id": "5d5f0fca14f9",
+  "title": "Machine Learning Engineer",
+  "company": "Telexistence in Japan",
+  "companySlug": "telexistence-in-japan",
+  "category": "ml",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "none",
+  "salaryMin": 6000000,
+  "salaryMax": 15000000,
+  "remote": "partial",
+  "applyFromAbroad": true,
+  "visaSupport": true,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/telexistence/telexistence-machine-learning-engineer-h9fg85"
+   }
+  ],
+  "postedAt": null,
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "status": "open",
@@ -8900,6 +9122,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8939,6 +9162,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -8978,6 +9202,7 @@
   "salaryMax": 13200000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9013,6 +9238,7 @@
   "salaryMax": 13200000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9048,6 +9274,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9087,6 +9314,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9126,6 +9354,7 @@
   "salaryMax": 20000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9161,6 +9390,7 @@
   "salaryMax": 20000000,
   "remote": "full",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9200,6 +9430,7 @@
   "salaryMax": 20000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9235,6 +9466,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9274,6 +9506,7 @@
   "salaryMax": 7500000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9313,6 +9546,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9352,6 +9586,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9391,6 +9626,7 @@
   "salaryMax": 9600000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9426,6 +9662,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9461,6 +9698,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9496,6 +9734,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9531,6 +9770,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9566,6 +9806,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9601,6 +9842,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9636,6 +9878,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9651,10 +9894,10 @@
   "closedAt": null
  },
  {
-  "id": "ee076ac72140",
+  "id": "d18db2a0e99d",
   "title": "Technical Product Manager - Robotaxi",
-  "company": "Wayve AI",
-  "companySlug": "wayve-ai",
+  "company": "Wayve AI in Japan",
+  "companySlug": "wayve-ai-in-japan",
   "category": "product",
   "tech": [
    "JavaScript",
@@ -9671,6 +9914,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9679,7 +9923,7 @@
     "url": "https://japan-dev.com/jobs/wayve-ai/wayve-ai-technical-product-manager---robotaxi-1jhbs5"
    }
   ],
-  "postedAt": "2026-11-11",
+  "postedAt": null,
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "status": "open",
@@ -9703,6 +9947,7 @@
   "salaryMax": 7200000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9733,6 +9978,7 @@
   "salaryMax": 6600000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9765,6 +10011,7 @@
   "salaryMax": 7920000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9797,6 +10044,7 @@
   "salaryMax": 7680000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9832,6 +10080,7 @@
   "salaryMax": 12000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9871,6 +10120,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9906,6 +10156,7 @@
   "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -9945,6 +10196,7 @@
   "salaryMax": 16000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Nagoya",
   "country": "JP",
   "sources": [
@@ -9980,6 +10232,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10015,6 +10268,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10050,6 +10304,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10085,6 +10340,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -10120,6 +10376,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10155,6 +10412,7 @@
   "salaryMax": 16000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10181,6 +10439,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10214,6 +10473,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10249,6 +10509,7 @@
   "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10258,35 +10519,6 @@
    }
   ],
   "postedAt": "2026-11-18",
-  "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-15",
-  "status": "open",
-  "closedAt": null
- },
- {
-  "id": "063e9f01f69a",
-  "title": "Lead 3D / Engine Engineer, AI deployment role, game studio",
-  "company": "abbeal",
-  "companySlug": "abbeal",
-  "category": "ml",
-  "tech": [
-   "C#",
-   "Unity"
-  ],
-  "japanese": "none",
-  "salaryMin": null,
-  "salaryMax": null,
-  "remote": "full",
-  "applyFromAbroad": false,
-  "city": "Tokyo",
-  "country": "JP",
-  "sources": [
-   {
-    "source": "tokyodev",
-    "url": "https://www.tokyodev.com/companies/abbeal/jobs/lead-3d-engine-engineer-unity-shaders-webgpu-ai"
-   }
-  ],
-  "postedAt": "2026-12-08",
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "status": "open",
@@ -10313,6 +10545,7 @@
   "salaryMax": 13000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10348,6 +10581,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10379,6 +10613,7 @@
   "salaryMax": null,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10414,6 +10649,7 @@
   "salaryMax": 11000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10449,6 +10685,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10484,6 +10721,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10519,6 +10757,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10554,6 +10793,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10589,6 +10829,7 @@
   "salaryMax": 10500000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10624,6 +10865,7 @@
   "salaryMax": 12000000,
   "remote": "full",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": null,
   "country": "JP",
   "sources": [
@@ -10659,6 +10901,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10694,6 +10937,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10729,6 +10973,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10764,6 +11009,7 @@
   "salaryMax": 7000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10799,6 +11045,7 @@
   "salaryMax": 10000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10834,6 +11081,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10869,6 +11117,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10904,6 +11153,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10939,6 +11189,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -10974,6 +11225,7 @@
   "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11009,6 +11261,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11044,6 +11297,7 @@
   "salaryMax": 11000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11079,6 +11333,7 @@
   "salaryMax": 8000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11114,6 +11369,7 @@
   "salaryMax": 8000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11149,6 +11405,7 @@
   "salaryMax": 7000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11184,6 +11441,7 @@
   "salaryMax": 12000000,
   "remote": "partial",
   "applyFromAbroad": false,
+  "visaSupport": true,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11223,6 +11481,7 @@
   "salaryMax": 11000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11258,6 +11517,7 @@
   "salaryMax": 8000000,
   "remote": "partial",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11293,6 +11553,7 @@
   "salaryMax": 8000000,
   "remote": "none",
   "applyFromAbroad": true,
+  "visaSupport": false,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -11310,5 +11571,143 @@
   "lastSeen": "2026-12-15",
   "status": "open",
   "closedAt": null
+ },
+ {
+  "id": "c92ae7e22c52",
+  "title": "Senior Quality Engineer, Workflow Platform, Nagoya",
+  "company": "Money Forward in Japan",
+  "companySlug": "money-forward-in-japan",
+  "category": "ml",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "none",
+  "salaryMin": 10000000,
+  "salaryMax": 15000000,
+  "remote": "partial",
+  "applyFromAbroad": true,
+  "visaSupport": null,
+  "city": "Nagoya",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/money-forward/money-forward-staff-quality-engineer-workflow-platform-nagoya-w8wrbo"
+   }
+  ],
+  "postedAt": null,
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": "closed",
+  "closedAt": "2026-12-15"
+ },
+ {
+  "id": "32864bcaaba8",
+  "title": "Machine Learning Engineer",
+  "company": "Telexistence",
+  "companySlug": "telexistence",
+  "category": "ml",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "none",
+  "salaryMin": 6000000,
+  "salaryMax": 15000000,
+  "remote": "partial",
+  "applyFromAbroad": true,
+  "visaSupport": null,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/telexistence/telexistence-machine-learning-engineer-h9fg85"
+   }
+  ],
+  "postedAt": "2026-12-10",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": "closed",
+  "closedAt": "2026-12-15"
+ },
+ {
+  "id": "ee076ac72140",
+  "title": "Technical Product Manager - Robotaxi",
+  "company": "Wayve AI",
+  "companySlug": "wayve-ai",
+  "category": "product",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "N2",
+  "salaryMin": 6000000,
+  "salaryMax": 15000000,
+  "remote": "partial",
+  "applyFromAbroad": true,
+  "visaSupport": null,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/wayve-ai/wayve-ai-technical-product-manager---robotaxi-1jhbs5"
+   }
+  ],
+  "postedAt": "2026-11-11",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": "closed",
+  "closedAt": "2026-12-15"
+ },
+ {
+  "id": "063e9f01f69a",
+  "title": "Lead 3D / Engine Engineer, AI deployment role, game studio",
+  "company": "abbeal",
+  "companySlug": "abbeal",
+  "category": "ml",
+  "tech": [
+   "C#",
+   "Unity"
+  ],
+  "japanese": "none",
+  "salaryMin": null,
+  "salaryMax": null,
+  "remote": "full",
+  "applyFromAbroad": false,
+  "visaSupport": null,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "tokyodev",
+    "url": "https://www.tokyodev.com/companies/abbeal/jobs/lead-3d-engine-engineer-unity-shaders-webgpu-ai"
+   }
+  ],
+  "postedAt": "2026-12-08",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": "closed",
+  "closedAt": "2026-12-15"
  }
 ]

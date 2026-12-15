@@ -86,7 +86,7 @@
   "slug": "abbeal",
   "name": "abbeal",
   "logoUrl": null,
-  "openJobs": 15,
+  "openJobs": 14,
   "categories": [
    "ml",
    "data",
@@ -116,7 +116,7 @@
   "slug": "telexistence",
   "name": "Telexistence",
   "logoUrl": null,
-  "openJobs": 15,
+  "openJobs": 14,
   "categories": [
    "backend",
    "ml",
@@ -128,7 +128,7 @@
    "React",
    "Vue",
    "Go",
-   "Ruby"
+   "C++"
   ],
   "cities": [
    "Tokyo"
@@ -298,12 +298,11 @@
   "slug": "wayve-ai",
   "name": "Wayve AI",
   "logoUrl": null,
-  "openJobs": 8,
+  "openJobs": 7,
   "categories": [
    "ml",
    "data",
-   "devops",
-   "product"
+   "devops"
   ],
   "tech": [
    "JavaScript",
@@ -760,9 +759,9 @@
    "Python",
    "Java",
    "AWS",
-   "Kotlin",
-   "Scala",
-   "PHP"
+   "JavaScript",
+   "React",
+   "Vue"
   ],
   "cities": [
    "Tokyo"
@@ -1631,28 +1630,6 @@
   "salaryMax": 9000000
  },
  {
-  "slug": "money-forward-in-japan",
-  "name": "Money Forward in Japan",
-  "logoUrl": null,
-  "openJobs": 1,
-  "categories": [
-   "ml"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Nagoya"
-  ],
-  "salaryMin": 10000000,
-  "salaryMax": 15000000
- },
- {
   "slug": "octopus-energy",
   "name": "Octopus Energy",
   "logoUrl": null,
@@ -1849,6 +1826,50 @@
   ],
   "salaryMin": 9000000,
   "salaryMax": 9000000
+ },
+ {
+  "slug": "telexistence-in-japan",
+  "name": "Telexistence in Japan",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "wayve-ai-in-japan",
+  "name": "Wayve AI in Japan",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "product"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
  },
  {
   "slug": "wovn",
