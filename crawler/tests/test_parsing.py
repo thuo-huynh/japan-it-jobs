@@ -105,3 +105,15 @@ def test_visa_flag_rules():
     assert visa_flag("", "Candidates must already hold a valid work visa.") is False
     assert visa_flag("", "We provide visa support and relocation assistance.") is True
     assert visa_flag("", "Nothing about it") is None
+
+
+def test_japan_dev_residents_only_wording():
+    """Wording from a real Japan Dev 'Residents Only' posting (2026-12-15)."""
+    from crawler.sources.base import abroad_flag
+    text = ("Residents Only Blockchain Engineer Remote OK - Anywhere in Japan Conditions 8M or more /yr "
+            "Apply from Japan Only No relocation to Japan (No visa sponsorship from overseas) "
+            "You must live in Japan to apply for this job. Applications from overseas are not accepted. "
+            "This job does not support relocation or visa sponsorship for overseas candidates.")
+    assert abroad_flag(text) is False
+    from crawler.sources.base import visa_flag
+    assert visa_flag(text, "") is False

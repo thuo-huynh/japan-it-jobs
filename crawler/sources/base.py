@@ -172,11 +172,18 @@ def posted_date(text: str) -> date | None:
 
 
 def abroad_flag(text: str) -> bool | None:
+    """Can someone living outside Japan apply? Negative wording is checked first:
+    'Applications from overseas are not accepted' must not read as a yes."""
     t = text.lower()
+    if re.search(
+        r"residents only|apply from japan only|must (currently )?(live|reside) in japan"
+        r"|applications? from (abroad|overseas) (are|is) not accepted"
+        r"|only (candidates|applicants) (living|residing|based) in japan",
+        t,
+    ):
+        return False
     if re.search(r"apply from (abroad|anywhere|overseas)|applications? from (abroad|anywhere|overseas)", t):
         return True
-    if re.search(r"(japan )?residents only|must (currently )?(live|reside) in japan|only (candidates|applicants) (living|residing|based) in japan", t):
-        return False
     return None
 
 
@@ -215,7 +222,7 @@ def ld_fields(ld: dict) -> dict:
 _VISA_NO = re.compile(
     r"no visa sponsorship|(not|unable to|cannot|can't|do not|don't) (provide |offer )?(visa )?sponsor"
     r"|must (already )?(have|hold) (a )?(valid )?(japanese )?(work )?visa|valid (japanese )?work visa (is )?required"
-    r"|visa sponsorship (is )?not (available|provided|supported)",
+    r"|visa sponsorship (is )?not (available|provided|supported)|does not support relocation or visa",
     re.I,
 )
 _VISA_YES = re.compile(
