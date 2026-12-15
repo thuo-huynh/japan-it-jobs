@@ -109,7 +109,7 @@
    "Nagoya",
    "Tokyo"
   ],
-  "salaryMin": 6000000,
+  "salaryMin": 7000000,
   "salaryMax": 16000000
  },
  {
@@ -134,7 +134,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMax": 13000000
  },
  {
   "slug": "mujin",
@@ -267,8 +267,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 6800000,
+  "salaryMax": 13000000
  },
  {
   "slug": "datachain",
@@ -315,8 +315,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "qubitcore",
@@ -363,8 +363,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "geniee",
@@ -461,8 +461,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "paypay-card-corporation",
@@ -511,7 +511,7 @@
    "Fukuoka",
    "Tokyo"
   ],
-  "salaryMin": 6000000,
+  "salaryMin": 7000000,
   "salaryMax": 15000000
  },
  {
@@ -559,8 +559,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13200000
  },
  {
   "slug": "wizcorp",
@@ -607,6 +607,29 @@
   "salaryMax": 13000000
  },
  {
+  "slug": "deepx",
+  "name": "DeepX",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "devops",
+   "backend"
+  ],
+  "tech": [
+   "Python",
+   "Docker",
+   "Node.js",
+   "C++",
+   "JavaScript",
+   "React"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
+ },
+ {
   "slug": "eve-autonomy",
   "name": "eve autonomy",
   "logoUrl": null,
@@ -650,8 +673,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 7500000,
+  "salaryMax": 13000000
  },
  {
   "slug": "kanaria-tech",
@@ -673,8 +696,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "lunaris",
@@ -719,8 +742,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "owndays",
@@ -744,7 +767,7 @@
    "Tokyo"
   ],
   "salaryMin": 4000000,
-  "salaryMax": 15000000
+  "salaryMax": 13000000
  },
  {
   "slug": "paypay-securities",
@@ -837,7 +860,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
+  "salaryMin": 8000000,
   "salaryMax": 15000000
  },
  {
@@ -857,8 +880,8 @@
    "Ruby"
   ],
   "cities": [],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "axelspace",
@@ -928,28 +951,6 @@
   "salaryMax": 20000000
  },
  {
-  "slug": "deepx",
-  "name": "DeepX",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "backend"
-  ],
-  "tech": [
-   "Node.js",
-   "Python",
-   "C++",
-   "Docker",
-   "JavaScript",
-   "React"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
- },
- {
   "slug": "indeed",
   "name": "Indeed",
   "logoUrl": null,
@@ -984,8 +985,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "jamm",
@@ -1030,8 +1031,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "katix",
@@ -1075,8 +1076,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "lowiro",
@@ -1210,8 +1211,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "rakuten-group",
@@ -1302,8 +1303,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "thecoo",
@@ -1347,8 +1348,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "visasq",
@@ -1474,8 +1475,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "cookpad",
@@ -1582,8 +1583,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "limina",
@@ -1604,8 +1605,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "mode",
@@ -1648,8 +1649,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "omakase-ai",
@@ -1670,8 +1671,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "piece",
@@ -1736,8 +1737,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "rokken",
@@ -1780,8 +1781,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "scoville",
@@ -1846,8 +1847,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "wayve-ai-in-japan",
@@ -1868,8 +1869,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMin": 8000000,
+  "salaryMax": 13000000
  },
  {
   "slug": "wovn",
