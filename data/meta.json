@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-16T01:29+09:00",
+ "updatedAt": "2026-12-16T19:07+09:00",
  "sources": [
   {
    "id": "tokyodev",
    "ok": true,
    "lastRun": "2026-12-16",
    "lastSuccess": "2026-12-16",
-   "jobCount": 140,
+   "jobCount": 137,
    "consecutiveFailures": 0,
    "error": null
   },
@@ -15,7 +15,7 @@
    "ok": true,
    "lastRun": "2026-12-16",
    "lastSuccess": "2026-12-16",
-   "jobCount": 278,
+   "jobCount": 277,
    "consecutiveFailures": 0,
    "error": null
   }
@@ -29,9 +29,9 @@
   },
   {
    "date": "2026-12-16",
-   "open": 317,
-   "new": 1,
-   "closed": 0
+   "open": 316,
+   "new": 2,
+   "closed": 2
   }
  ]
 }
