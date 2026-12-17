@@ -28,6 +28,36 @@
   "salaryMax": 21000000
  },
  {
+  "slug": "abbeal",
+  "name": "abbeal",
+  "logoUrl": null,
+  "openJobs": 18,
+  "categories": [
+   "security",
+   "ml",
+   "data",
+   "embedded",
+   "fullstack",
+   "other",
+   "frontend",
+   "qa"
+  ],
+  "tech": [
+   "React",
+   "JavaScript",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Nagoya",
+   "Tokyo"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 16000000
+ },
+ {
   "slug": "estie",
   "name": "estie",
   "logoUrl": null,
@@ -81,36 +111,6 @@
   ],
   "salaryMin": 5000000,
   "salaryMax": 14000000
- },
- {
-  "slug": "abbeal",
-  "name": "abbeal",
-  "logoUrl": null,
-  "openJobs": 14,
-  "categories": [
-   "ml",
-   "data",
-   "security",
-   "embedded",
-   "fullstack",
-   "other",
-   "frontend",
-   "qa"
-  ],
-  "tech": [
-   "React",
-   "JavaScript",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Nagoya",
-   "Tokyo"
-  ],
-  "salaryMin": 7000000,
-  "salaryMax": 16000000
  },
  {
   "slug": "telexistence",
@@ -390,31 +390,6 @@
   "salaryMax": 40000000
  },
  {
-  "slug": "meetsmore",
-  "name": "MeetsMore",
-  "logoUrl": null,
-  "openJobs": 5,
-  "categories": [
-   "em",
-   "security",
-   "fullstack",
-   "ml"
-  ],
-  "tech": [
-   "TypeScript",
-   "JavaScript",
-   "React",
-   "Node.js",
-   "AWS",
-   "React Native"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 6500000,
-  "salaryMax": 14000000
- },
- {
   "slug": "nalalys",
   "name": "NaLaLys",
   "logoUrl": null,
@@ -514,6 +489,30 @@
   ],
   "salaryMin": 7000000,
   "salaryMax": 15000000
+ },
+ {
+  "slug": "meetsmore",
+  "name": "MeetsMore",
+  "logoUrl": null,
+  "openJobs": 4,
+  "categories": [
+   "em",
+   "security",
+   "fullstack"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Node.js",
+   "AWS",
+   "React Native"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6500000,
+  "salaryMax": 14000000
  },
  {
   "slug": "powerx",
@@ -1103,29 +1102,6 @@
   "salaryMax": 12000000
  },
  {
-  "slug": "mantra",
-  "name": "Mantra",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "backend",
-   "mobile"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Django"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 6000000,
-  "salaryMax": 9000000
- },
- {
   "slug": "mico",
   "name": "Mico",
   "logoUrl": null,
@@ -1362,12 +1338,12 @@
    "mobile"
   ],
   "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
    "Python",
-   "GCP",
-   "Azure",
-   "TypeScript",
-   "Angular",
-   "FastAPI"
+   "TypeScript"
   ],
   "cities": [
    "Tokyo"
@@ -1610,26 +1586,48 @@
   "salaryMax": 9000000
  },
  {
-  "slug": "meetsmore-in-japan",
-  "name": "MeetsMore in Japan",
+  "slug": "mantra",
+  "name": "Mantra",
   "logoUrl": null,
   "openJobs": 1,
   "categories": [
-   "ml"
+   "backend"
   ],
   "tech": [
-   "TypeScript",
    "JavaScript",
    "React",
    "Vue",
    "Go",
-   "Python"
+   "Python",
+   "Django"
   ],
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6500000,
-  "salaryMax": 10500000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "mantra-in-japan",
+  "name": "Mantra in Japan",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "mobile"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Django"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "mode",
