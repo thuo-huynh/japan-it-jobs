@@ -316,7 +316,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "qubitcore",
@@ -364,7 +364,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "geniee",
@@ -388,6 +388,31 @@
   ],
   "salaryMin": 7000000,
   "salaryMax": 40000000
+ },
+ {
+  "slug": "ly-corporation",
+  "name": "LY Corporation",
+  "logoUrl": null,
+  "openJobs": 5,
+  "categories": [
+   "ml",
+   "mobile",
+   "backend"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Fukuoka",
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
  },
  {
   "slug": "nalalys",
@@ -438,7 +463,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "paypay-card-corporation",
@@ -464,31 +489,6 @@
   ],
   "salaryMin": null,
   "salaryMax": null
- },
- {
-  "slug": "ly-corporation",
-  "name": "LY Corporation",
-  "logoUrl": null,
-  "openJobs": 4,
-  "categories": [
-   "mobile",
-   "backend",
-   "ml"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Fukuoka",
-   "Tokyo"
-  ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
  },
  {
   "slug": "meetsmore",
@@ -627,7 +627,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "eve-autonomy",
@@ -674,7 +674,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 10200000
  },
  {
   "slug": "kanaria-tech",
@@ -697,7 +697,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "lunaris",
@@ -743,7 +743,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "owndays",
@@ -881,7 +881,7 @@
   ],
   "cities": [],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "axelspace",
@@ -951,21 +951,6 @@
   "salaryMax": 20000000
  },
  {
-  "slug": "indeed",
-  "name": "Indeed",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "product"
-  ],
-  "tech": [],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 11060000,
-  "salaryMax": 16580000
- },
- {
   "slug": "infostellar",
   "name": "Infostellar",
   "logoUrl": null,
@@ -986,7 +971,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "jamm",
@@ -1032,7 +1017,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "katix",
@@ -1077,7 +1062,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "lowiro",
@@ -1212,7 +1197,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "rakuten-group",
@@ -1304,7 +1289,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "thecoo",
@@ -1349,7 +1334,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "visasq",
@@ -1476,7 +1461,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "cookpad",
@@ -1584,7 +1569,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "limina",
@@ -1606,7 +1591,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "mode",
@@ -1650,7 +1635,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "omakase-ai",
@@ -1672,7 +1657,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "piece",
@@ -1738,7 +1723,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "rokken",
@@ -1782,7 +1767,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 12000000
+  "salaryMax": 6000000
  },
  {
   "slug": "scoville",
