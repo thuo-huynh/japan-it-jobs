@@ -31,13 +31,12 @@
   "slug": "abbeal",
   "name": "abbeal",
   "logoUrl": null,
-  "openJobs": 18,
+  "openJobs": 17,
   "categories": [
    "security",
    "ml",
    "data",
    "embedded",
-   "fullstack",
    "other",
    "frontend",
    "qa"
@@ -133,7 +132,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 15000000
+  "salaryMax": 12000000
  },
  {
   "slug": "mujin",
@@ -267,6 +266,29 @@
    "Tokyo"
   ],
   "salaryMin": 6800000,
+  "salaryMax": 12500000
+ },
+ {
+  "slug": "qubitcore",
+  "name": "Qubitcore",
+  "logoUrl": null,
+  "openJobs": 9,
+  "categories": [
+   "ml",
+   "embedded"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Okinawa"
+  ],
+  "salaryMin": 8000000,
   "salaryMax": 15000000
  },
  {
@@ -314,30 +336,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
- },
- {
-  "slug": "qubitcore",
-  "name": "Qubitcore",
-  "logoUrl": null,
-  "openJobs": 6,
-  "categories": [
-   "embedded",
-   "ml"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Okinawa"
-  ],
-  "salaryMin": 8000000,
+  "salaryMin": 10000000,
   "salaryMax": 10000000
  },
  {
@@ -362,8 +361,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "geniee",
@@ -461,8 +460,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "paypay-card-corporation",
@@ -559,7 +558,7 @@
    "Tokyo"
   ],
   "salaryMin": 9900000,
-  "salaryMax": 15000000
+  "salaryMax": 13200000
  },
  {
   "slug": "wizcorp",
@@ -625,8 +624,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "eve-autonomy",
@@ -673,7 +672,7 @@
    "Tokyo"
   ],
   "salaryMin": 7500000,
-  "salaryMax": 15000000
+  "salaryMax": 10200000
  },
  {
   "slug": "kanaria-tech",
@@ -695,8 +694,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "lunaris",
@@ -741,8 +740,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "owndays",
@@ -766,7 +765,7 @@
    "Tokyo"
   ],
   "salaryMin": 4000000,
-  "salaryMax": 15000000
+  "salaryMax": 12000000
  },
  {
   "slug": "paypay-securities",
@@ -879,8 +878,8 @@
    "Ruby"
   ],
   "cities": [],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "axelspace",
@@ -969,8 +968,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "jamm",
@@ -1015,8 +1014,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "katix",
@@ -1060,8 +1059,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "lowiro",
@@ -1195,8 +1194,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "rakuten-group",
@@ -1220,29 +1219,6 @@
   ],
   "salaryMin": 5600000,
   "salaryMax": 13000000
- },
- {
-  "slug": "samansa",
-  "name": "SAMANSA",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "ml",
-   "mobile"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 5500000,
-  "salaryMax": 9000000
  },
  {
   "slug": "solafune",
@@ -1287,8 +1263,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "thecoo",
@@ -1332,8 +1308,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "visasq",
@@ -1459,8 +1435,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "cookpad",
@@ -1567,8 +1543,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "limina",
@@ -1589,8 +1565,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "mode",
@@ -1633,8 +1609,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "omakase-ai",
@@ -1655,8 +1631,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "piece",
@@ -1721,8 +1697,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "rokken",
@@ -1765,8 +1741,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
+  "salaryMin": 10000000,
+  "salaryMax": 10000000
  },
  {
   "slug": "scoville",
@@ -1811,28 +1787,6 @@
   ],
   "salaryMin": 9000000,
   "salaryMax": 9000000
- },
- {
-  "slug": "telexistence-in-japan",
-  "name": "Telexistence in Japan",
-  "logoUrl": null,
-  "openJobs": 1,
-  "categories": [
-   "ml"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 15000000,
-  "salaryMax": 15000000
  },
  {
   "slug": "wovn",
