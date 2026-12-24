@@ -1,5 +1,113 @@
 [
  {
+  "id": "0d897fd8bb9a",
+  "title": "Infrastructure Engineer (Azure)",
+  "company": "Bluefield Energy in Japan",
+  "companySlug": "bluefield-energy-in-japan",
+  "category": "devops",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "N2",
+  "salaryMin": 8000000,
+  "salaryMax": 15000000,
+  "remote": "partial",
+  "applyFromAbroad": true,
+  "visaSupport": true,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/bluefield-energy/bluefield-energy-senior-cloud-engineer-azure-q992q6"
+   }
+  ],
+  "postedAt": null,
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24",
+  "status": "open",
+  "closedAt": null
+ },
+ {
+  "id": "098357458d92",
+  "title": "Robotics Deployment Engineer",
+  "company": "RLWRLD",
+  "companySlug": "rlwrld",
+  "category": "embedded",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "none",
+  "salaryMin": 6000000,
+  "salaryMax": 15000000,
+  "remote": "none",
+  "applyFromAbroad": false,
+  "visaSupport": false,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/rlwrld/rlwrld-robotics-deployment-engineer-sbie8y"
+   }
+  ],
+  "postedAt": "2026-12-23",
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24",
+  "status": "open",
+  "closedAt": null
+ },
+ {
+  "id": "19965be4dc9b",
+  "title": "Robotics Deployment Project Manager",
+  "company": "RLWRLD",
+  "companySlug": "rlwrld",
+  "category": "embedded",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "N2",
+  "salaryMin": 6000000,
+  "salaryMax": 15000000,
+  "remote": "none",
+  "applyFromAbroad": false,
+  "visaSupport": false,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/rlwrld/rlwrld-robotics-deployment-project-manager-2hdry8"
+   }
+  ],
+  "postedAt": "2026-12-23",
+  "firstSeen": "2026-12-24",
+  "lastSeen": "2026-12-24",
+  "status": "open",
+  "closedAt": null
+ },
+ {
   "id": "b690b4498a33",
   "title": "Lead Quantum Error Correction (QEC) Researcher / Head of QEC Research",
   "company": "Qubitcore",
@@ -31,7 +139,7 @@
   ],
   "postedAt": "2026-12-21",
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -67,7 +175,7 @@
   ],
   "postedAt": "2026-12-21",
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -103,7 +211,7 @@
   ],
   "postedAt": "2026-12-21",
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -139,7 +247,7 @@
   ],
   "postedAt": "2026-11-21",
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -175,7 +283,7 @@
   ],
   "postedAt": "2026-12-17",
   "firstSeen": "2026-12-18",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -197,7 +305,7 @@
   ],
   "japanese": "unknown",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -211,7 +319,7 @@
   ],
   "postedAt": "2026-12-16",
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -233,7 +341,7 @@
   ],
   "japanese": "unknown",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -247,7 +355,7 @@
   ],
   "postedAt": "2026-12-16",
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -283,7 +391,7 @@
   ],
   "postedAt": "2026-12-16",
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -305,7 +413,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -319,7 +427,7 @@
   ],
   "postedAt": "2026-12-16",
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -341,7 +449,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": true,
@@ -359,7 +467,7 @@
   ],
   "postedAt": "2026-12-15",
   "firstSeen": "2026-12-16",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -399,7 +507,7 @@
   ],
   "postedAt": "2026-11-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -421,7 +529,7 @@
   ],
   "japanese": "N3",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -435,7 +543,7 @@
   ],
   "postedAt": "2026-11-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -457,7 +565,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -471,7 +579,7 @@
   ],
   "postedAt": "2026-06-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -493,7 +601,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": null,
@@ -515,7 +623,7 @@
   ],
   "postedAt": "2026-07-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -551,7 +659,7 @@
   ],
   "postedAt": "2026-11-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -599,7 +707,7 @@
   ],
   "postedAt": "2025-12-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -621,7 +729,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -635,7 +743,7 @@
   ],
   "postedAt": "2026-07-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -657,7 +765,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -675,7 +783,7 @@
   ],
   "postedAt": "2026-07-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -697,7 +805,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -711,7 +819,7 @@
   ],
   "postedAt": "2026-07-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -733,7 +841,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -747,7 +855,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -787,7 +895,7 @@
   ],
   "postedAt": "2025-12-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -823,7 +931,7 @@
   ],
   "postedAt": "2024-11-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -845,7 +953,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -859,7 +967,7 @@
   ],
   "postedAt": "2026-10-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -881,7 +989,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -895,7 +1003,7 @@
   ],
   "postedAt": "2026-10-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -922,7 +1030,7 @@
   ],
   "postedAt": "2026-09-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -944,7 +1052,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": false,
   "visaSupport": null,
@@ -958,7 +1066,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -994,7 +1102,7 @@
   ],
   "postedAt": "2026-04-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1030,7 +1138,7 @@
   ],
   "postedAt": "2026-10-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1070,7 +1178,7 @@
   ],
   "postedAt": "2026-07-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1110,7 +1218,7 @@
   ],
   "postedAt": "2026-09-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1150,43 +1258,7 @@
   ],
   "postedAt": "2026-09-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
-  "status": "open",
-  "closedAt": null
- },
- {
-  "id": "a7ac39d16671",
-  "title": "Infrastructure Engineer (Azure)",
-  "company": "Bluefield Energy",
-  "companySlug": "bluefield-energy",
-  "category": "devops",
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby",
-   "Rails",
-   "Java"
-  ],
-  "japanese": "N2",
-  "salaryMin": 8000000,
-  "salaryMax": 15000000,
-  "remote": "partial",
-  "applyFromAbroad": true,
-  "visaSupport": true,
-  "city": "Tokyo",
-  "country": "JP",
-  "sources": [
-   {
-    "source": "japandev",
-    "url": "https://japan-dev.com/jobs/bluefield-energy/bluefield-energy-senior-cloud-engineer-azure-q992q6"
-   }
-  ],
-  "postedAt": "2026-11-10",
-  "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1222,7 +1294,7 @@
   ],
   "postedAt": "2026-11-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1258,7 +1330,7 @@
   ],
   "postedAt": "2026-09-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1294,7 +1366,7 @@
   ],
   "postedAt": "2026-12-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1330,7 +1402,7 @@
   ],
   "postedAt": "2026-10-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1362,7 +1434,7 @@
   ],
   "postedAt": "2026-07-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1402,7 +1474,7 @@
   ],
   "postedAt": "2026-09-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1438,7 +1510,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1474,7 +1546,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1510,7 +1582,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1546,7 +1618,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1582,7 +1654,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1618,7 +1690,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1654,7 +1726,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1676,7 +1748,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -1694,7 +1766,7 @@
   ],
   "postedAt": "2026-09-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1716,7 +1788,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -1734,7 +1806,7 @@
   ],
   "postedAt": "2026-10-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1770,7 +1842,7 @@
   ],
   "postedAt": "2026-06-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1806,7 +1878,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1842,7 +1914,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1878,7 +1950,7 @@
   ],
   "postedAt": "2026-07-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1914,7 +1986,7 @@
   ],
   "postedAt": "2026-07-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1950,7 +2022,7 @@
   ],
   "postedAt": "2026-08-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -1986,7 +2058,7 @@
   ],
   "postedAt": "2026-10-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2022,7 +2094,7 @@
   ],
   "postedAt": "2026-08-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2058,7 +2130,7 @@
   ],
   "postedAt": "2026-09-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2094,7 +2166,7 @@
   ],
   "postedAt": "2026-09-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2130,7 +2202,7 @@
   ],
   "postedAt": "2026-08-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2170,7 +2242,7 @@
   ],
   "postedAt": "2026-02-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2210,7 +2282,7 @@
   ],
   "postedAt": "2025-08-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2246,7 +2318,7 @@
   ],
   "postedAt": "2025-01-31",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2275,7 +2347,7 @@
   ],
   "postedAt": "2026-02-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2308,7 +2380,7 @@
   ],
   "postedAt": "2025-04-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2344,7 +2416,7 @@
   ],
   "postedAt": "2026-10-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2373,7 +2445,7 @@
   ],
   "postedAt": "2024-10-03",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2413,7 +2485,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2435,7 +2507,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -2449,7 +2521,7 @@
   ],
   "postedAt": "2026-07-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2471,7 +2543,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -2485,7 +2557,7 @@
   ],
   "postedAt": "2026-07-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2521,7 +2593,7 @@
   ],
   "postedAt": "2026-07-31",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2557,7 +2629,7 @@
   ],
   "postedAt": "2026-04-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2593,7 +2665,7 @@
   ],
   "postedAt": "2026-04-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2629,7 +2701,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2665,7 +2737,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2701,7 +2773,7 @@
   ],
   "postedAt": "2026-10-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2728,7 +2800,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2750,7 +2822,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -2764,7 +2836,7 @@
   ],
   "postedAt": "2026-09-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2799,7 +2871,7 @@
   ],
   "postedAt": "2024-10-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2839,7 +2911,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2872,7 +2944,7 @@
   ],
   "postedAt": "2026-12-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2912,7 +2984,7 @@
   ],
   "postedAt": "2026-10-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2952,7 +3024,7 @@
   ],
   "postedAt": "2025-08-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -2992,7 +3064,7 @@
   ],
   "postedAt": "2026-03-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3032,7 +3104,7 @@
   ],
   "postedAt": "2025-06-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3054,7 +3126,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -3068,7 +3140,7 @@
   ],
   "postedAt": "2026-09-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3090,7 +3162,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -3108,7 +3180,7 @@
   ],
   "postedAt": "2026-09-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3144,7 +3216,7 @@
   ],
   "postedAt": "2026-06-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3180,7 +3252,7 @@
   ],
   "postedAt": "2026-07-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3202,7 +3274,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": false,
@@ -3216,7 +3288,7 @@
   ],
   "postedAt": "2026-08-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3238,7 +3310,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": false,
@@ -3252,7 +3324,7 @@
   ],
   "postedAt": "2026-08-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3288,7 +3360,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3324,7 +3396,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3360,7 +3432,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3396,7 +3468,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3432,7 +3504,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3468,7 +3540,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3504,7 +3576,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3540,7 +3612,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3576,7 +3648,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3612,7 +3684,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3652,7 +3724,7 @@
   ],
   "postedAt": "2026-09-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3692,7 +3764,7 @@
   ],
   "postedAt": "2026-09-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3714,7 +3786,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -3732,7 +3804,7 @@
   ],
   "postedAt": "2026-10-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3754,7 +3826,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -3768,7 +3840,7 @@
   ],
   "postedAt": "2026-08-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3790,7 +3862,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -3804,7 +3876,7 @@
   ],
   "postedAt": "2026-08-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3826,7 +3898,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -3840,7 +3912,7 @@
   ],
   "postedAt": "2026-08-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3862,7 +3934,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -3876,7 +3948,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3898,7 +3970,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -3912,7 +3984,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3948,7 +4020,7 @@
   ],
   "postedAt": "2026-08-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -3984,7 +4056,7 @@
   ],
   "postedAt": "2026-10-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4006,7 +4078,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": null,
@@ -4020,7 +4092,7 @@
   ],
   "postedAt": "2026-05-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4056,7 +4128,7 @@
   ],
   "postedAt": "2026-08-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4078,7 +4150,7 @@
   ],
   "japanese": "N1",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -4092,7 +4164,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4121,7 +4193,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4152,7 +4224,7 @@
   ],
   "postedAt": "2026-11-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4192,7 +4264,7 @@
   ],
   "postedAt": "2024-11-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4232,7 +4304,7 @@
   ],
   "postedAt": "2026-09-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4268,7 +4340,7 @@
   ],
   "postedAt": "2026-08-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4308,7 +4380,7 @@
   ],
   "postedAt": "2026-10-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4348,7 +4420,7 @@
   ],
   "postedAt": "2026-10-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4388,7 +4460,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4428,7 +4500,7 @@
   ],
   "postedAt": "2026-02-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4450,7 +4522,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -4464,7 +4536,7 @@
   ],
   "postedAt": "2026-07-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4500,7 +4572,7 @@
   ],
   "postedAt": "2026-07-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4522,7 +4594,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -4540,7 +4612,7 @@
   ],
   "postedAt": "2026-04-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4576,7 +4648,7 @@
   ],
   "postedAt": "2026-09-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4612,7 +4684,7 @@
   ],
   "postedAt": "2026-07-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4641,7 +4713,7 @@
   ],
   "postedAt": "2026-11-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4677,7 +4749,7 @@
   ],
   "postedAt": "2026-09-03",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4713,7 +4785,7 @@
   ],
   "postedAt": "2026-09-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4753,7 +4825,7 @@
   ],
   "postedAt": "2026-12-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4793,7 +4865,7 @@
   ],
   "postedAt": "2026-06-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4833,7 +4905,7 @@
   ],
   "postedAt": "2026-06-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4873,7 +4945,7 @@
   ],
   "postedAt": "2026-04-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4913,7 +4985,7 @@
   ],
   "postedAt": "2026-10-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4953,7 +5025,7 @@
   ],
   "postedAt": "2026-10-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -4989,7 +5061,7 @@
   ],
   "postedAt": "2026-03-31",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5022,7 +5094,7 @@
   ],
   "postedAt": "2026-04-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5058,7 +5130,7 @@
   ],
   "postedAt": "2026-01-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5085,7 +5157,7 @@
   ],
   "postedAt": "2026-01-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5121,7 +5193,7 @@
   ],
   "postedAt": "2026-01-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5148,7 +5220,7 @@
   ],
   "postedAt": "2026-01-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5188,7 +5260,7 @@
   ],
   "postedAt": "2026-03-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5224,7 +5296,7 @@
   ],
   "postedAt": "2025-10-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5260,7 +5332,7 @@
   ],
   "postedAt": "2026-10-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5296,7 +5368,7 @@
   ],
   "postedAt": "2026-10-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5331,7 +5403,7 @@
   ],
   "postedAt": "2025-08-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5371,7 +5443,7 @@
   ],
   "postedAt": "2026-08-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5411,7 +5483,7 @@
   ],
   "postedAt": "2025-11-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5445,7 +5517,7 @@
   ],
   "postedAt": "2026-01-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5485,7 +5557,7 @@
   ],
   "postedAt": "2026-12-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5525,7 +5597,7 @@
   ],
   "postedAt": "2026-07-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5556,7 +5628,7 @@
   ],
   "postedAt": "2025-10-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5596,7 +5668,7 @@
   ],
   "postedAt": "2026-12-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5636,7 +5708,7 @@
   ],
   "postedAt": "2026-11-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5676,7 +5748,7 @@
   ],
   "postedAt": "2026-09-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5716,7 +5788,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5752,7 +5824,7 @@
   ],
   "postedAt": "2026-10-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5788,7 +5860,7 @@
   ],
   "postedAt": "2026-10-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5824,7 +5896,7 @@
   ],
   "postedAt": "2026-08-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5860,7 +5932,7 @@
   ],
   "postedAt": "2026-08-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5900,7 +5972,7 @@
   ],
   "postedAt": "2026-10-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5936,7 +6008,7 @@
   ],
   "postedAt": "2026-10-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -5972,7 +6044,7 @@
   ],
   "postedAt": "2026-08-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6008,7 +6080,7 @@
   ],
   "postedAt": "2026-11-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6048,7 +6120,7 @@
   ],
   "postedAt": "2026-03-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6084,7 +6156,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6120,7 +6192,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6156,7 +6228,7 @@
   ],
   "postedAt": "2026-06-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6196,7 +6268,7 @@
   ],
   "postedAt": "2026-05-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6232,7 +6304,7 @@
   ],
   "postedAt": "2026-10-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6268,7 +6340,7 @@
   ],
   "postedAt": "2026-03-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6304,7 +6376,7 @@
   ],
   "postedAt": "2026-09-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6331,7 +6403,7 @@
   ],
   "postedAt": "2026-11-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6358,7 +6430,7 @@
   ],
   "postedAt": "2026-10-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6394,7 +6466,7 @@
   ],
   "postedAt": "2026-08-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6423,7 +6495,7 @@
   ],
   "postedAt": "2026-11-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6445,7 +6517,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -6463,7 +6535,7 @@
   ],
   "postedAt": "2026-12-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6485,7 +6557,7 @@
   ],
   "japanese": "N3",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -6499,7 +6571,7 @@
   ],
   "postedAt": "2026-04-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6535,7 +6607,7 @@
   ],
   "postedAt": "2026-11-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6571,7 +6643,7 @@
   ],
   "postedAt": "2026-07-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6593,7 +6665,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": null,
@@ -6607,7 +6679,7 @@
   ],
   "postedAt": "2026-05-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6647,7 +6719,7 @@
   ],
   "postedAt": "2025-09-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6703,7 +6775,7 @@
   ],
   "postedAt": "2025-10-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6747,7 +6819,7 @@
   ],
   "postedAt": "2026-01-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6787,7 +6859,7 @@
   ],
   "postedAt": "2026-06-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6835,7 +6907,7 @@
   ],
   "postedAt": "2026-05-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6875,7 +6947,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6911,7 +6983,7 @@
   ],
   "postedAt": "2025-12-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6947,7 +7019,7 @@
   ],
   "postedAt": "2026-05-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -6987,7 +7059,7 @@
   ],
   "postedAt": "2026-11-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7027,7 +7099,7 @@
   ],
   "postedAt": "2026-07-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7049,7 +7121,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -7063,7 +7135,7 @@
   ],
   "postedAt": "2026-06-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7085,7 +7157,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -7099,7 +7171,7 @@
   ],
   "postedAt": "2026-05-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7121,7 +7193,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -7135,7 +7207,7 @@
   ],
   "postedAt": "2026-05-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7157,7 +7229,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -7171,7 +7243,7 @@
   ],
   "postedAt": "2025-05-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7193,7 +7265,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -7207,7 +7279,7 @@
   ],
   "postedAt": "2024-06-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7241,7 +7313,7 @@
   ],
   "postedAt": "2026-06-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7273,7 +7345,7 @@
   ],
   "postedAt": "2025-10-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7309,7 +7381,7 @@
   ],
   "postedAt": "2025-07-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7341,7 +7413,7 @@
   ],
   "postedAt": "2024-04-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7376,7 +7448,7 @@
   ],
   "postedAt": "2025-12-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7416,7 +7488,7 @@
   ],
   "postedAt": "2025-12-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7452,7 +7524,7 @@
   ],
   "postedAt": "2026-06-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7492,7 +7564,7 @@
   ],
   "postedAt": "2026-08-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7514,7 +7586,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -7528,7 +7600,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7550,7 +7622,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -7564,7 +7636,7 @@
   ],
   "postedAt": "2026-10-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7600,7 +7672,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7636,7 +7708,7 @@
   ],
   "postedAt": "2026-07-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7672,7 +7744,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7708,7 +7780,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7744,7 +7816,7 @@
   ],
   "postedAt": "2026-04-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7780,7 +7852,7 @@
   ],
   "postedAt": "2026-05-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7816,7 +7888,7 @@
   ],
   "postedAt": "2026-04-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7852,7 +7924,7 @@
   ],
   "postedAt": "2026-05-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7892,7 +7964,7 @@
   ],
   "postedAt": "2026-04-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7928,7 +8000,7 @@
   ],
   "postedAt": "2026-10-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -7964,7 +8036,7 @@
   ],
   "postedAt": "2026-10-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8000,7 +8072,7 @@
   ],
   "postedAt": "2026-11-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8036,7 +8108,7 @@
   ],
   "postedAt": "2026-11-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8058,7 +8130,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8076,7 +8148,7 @@
   ],
   "postedAt": "2026-11-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8098,7 +8170,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8112,7 +8184,7 @@
   ],
   "postedAt": "2026-10-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8134,7 +8206,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8152,7 +8224,7 @@
   ],
   "postedAt": "2026-02-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8174,7 +8246,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8192,7 +8264,7 @@
   ],
   "postedAt": "2026-10-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8214,7 +8286,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8232,7 +8304,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8254,7 +8326,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8272,7 +8344,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8294,7 +8366,7 @@
   ],
   "japanese": "N3",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -8308,7 +8380,7 @@
   ],
   "postedAt": "2026-07-31",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8344,7 +8416,7 @@
   ],
   "postedAt": "2026-07-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8366,7 +8438,7 @@
   ],
   "japanese": "N3",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8380,7 +8452,7 @@
   ],
   "postedAt": "2026-08-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8420,7 +8492,7 @@
   ],
   "postedAt": "2024-08-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8456,7 +8528,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8492,7 +8564,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8532,7 +8604,7 @@
   ],
   "postedAt": "2026-10-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8554,7 +8626,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8572,7 +8644,7 @@
   ],
   "postedAt": "2026-09-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8594,7 +8666,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8608,7 +8680,7 @@
   ],
   "postedAt": "2026-04-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8642,7 +8714,7 @@
   ],
   "postedAt": "2026-07-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8673,7 +8745,7 @@
   ],
   "postedAt": "2024-10-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8702,7 +8774,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8742,7 +8814,7 @@
   ],
   "postedAt": "2026-11-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8778,7 +8850,7 @@
   ],
   "postedAt": "2026-08-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8800,7 +8872,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8818,7 +8890,7 @@
   ],
   "postedAt": "2026-09-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8849,7 +8921,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8881,7 +8953,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8903,7 +8975,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8921,7 +8993,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8943,7 +9015,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -8961,7 +9033,7 @@
   ],
   "postedAt": "2026-11-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -8983,7 +9055,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9001,7 +9073,7 @@
   ],
   "postedAt": "2026-11-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9041,7 +9113,7 @@
   ],
   "postedAt": "2026-05-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9071,7 +9143,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9093,7 +9165,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9107,7 +9179,7 @@
   ],
   "postedAt": "2026-05-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9129,7 +9201,7 @@
   ],
   "japanese": "N3",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9147,7 +9219,7 @@
   ],
   "postedAt": "2026-09-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9169,7 +9241,7 @@
   ],
   "japanese": "N2",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -9187,7 +9259,7 @@
   ],
   "postedAt": "2026-06-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9209,7 +9281,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -9227,7 +9299,7 @@
   ],
   "postedAt": "2026-06-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9263,7 +9335,7 @@
   ],
   "postedAt": "2026-09-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9299,7 +9371,7 @@
   ],
   "postedAt": "2026-09-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9321,7 +9393,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9339,7 +9411,7 @@
   ],
   "postedAt": "2026-09-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9361,7 +9433,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9379,79 +9451,7 @@
   ],
   "postedAt": "2026-09-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
-  "status": "open",
-  "closedAt": null
- },
- {
-  "id": "e90670b714c8",
-  "title": "Databricks Resident Solutions Architect",
-  "company": "Ultra Tendency",
-  "companySlug": "ultra-tendency",
-  "category": "security",
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby",
-   "Rails",
-   "Java"
-  ],
-  "japanese": "N2",
-  "salaryMin": 8000000,
-  "salaryMax": 20000000,
-  "remote": "partial",
-  "applyFromAbroad": false,
-  "visaSupport": false,
-  "city": "Tokyo",
-  "country": "JP",
-  "sources": [
-   {
-    "source": "japandev",
-    "url": "https://japan-dev.com/jobs/ultra-tendency/ultra-tendency-databricks-resident-solutions-architect-mcxh4g"
-   }
-  ],
-  "postedAt": "2026-08-18",
-  "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
-  "status": "open",
-  "closedAt": null
- },
- {
-  "id": "478e63b40ca9",
-  "title": "Senior Data Engineer - Databricks",
-  "company": "Ultra Tendency",
-  "companySlug": "ultra-tendency",
-  "category": "data",
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby",
-   "Rails",
-   "Java"
-  ],
-  "japanese": "N2",
-  "salaryMin": 8000000,
-  "salaryMax": 20000000,
-  "remote": "partial",
-  "applyFromAbroad": false,
-  "visaSupport": false,
-  "city": "Tokyo",
-  "country": "JP",
-  "sources": [
-   {
-    "source": "japandev",
-    "url": "https://japan-dev.com/jobs/ultra-tendency/ultra-tendency-senior-data-engineer---databricks-vwe9sw"
-   }
-  ],
-  "postedAt": "2026-08-18",
-  "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9487,7 +9487,7 @@
   ],
   "postedAt": "2026-08-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9523,7 +9523,7 @@
   ],
   "postedAt": "2026-09-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9563,7 +9563,7 @@
   ],
   "postedAt": "2026-09-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9603,7 +9603,7 @@
   ],
   "postedAt": "2026-02-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9643,7 +9643,7 @@
   ],
   "postedAt": "2026-04-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9679,7 +9679,7 @@
   ],
   "postedAt": "2025-09-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9701,7 +9701,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9715,7 +9715,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9737,7 +9737,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9751,7 +9751,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9773,7 +9773,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9787,7 +9787,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9809,7 +9809,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9823,7 +9823,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9845,7 +9845,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9859,7 +9859,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9881,7 +9881,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9895,7 +9895,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9917,7 +9917,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -9931,7 +9931,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9964,7 +9964,7 @@
   ],
   "postedAt": "2026-03-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -9995,7 +9995,7 @@
   ],
   "postedAt": "2026-03-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10028,7 +10028,7 @@
   ],
   "postedAt": "2026-03-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10061,7 +10061,7 @@
   ],
   "postedAt": "2026-03-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10101,7 +10101,7 @@
   ],
   "postedAt": "2026-11-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10137,7 +10137,7 @@
   ],
   "postedAt": "2026-11-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10159,7 +10159,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "none",
   "applyFromAbroad": true,
   "visaSupport": true,
@@ -10177,7 +10177,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10213,7 +10213,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10235,7 +10235,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -10249,7 +10249,7 @@
   ],
   "postedAt": "2026-11-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10271,7 +10271,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -10285,7 +10285,7 @@
   ],
   "postedAt": "2026-11-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10307,7 +10307,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "partial",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -10321,7 +10321,7 @@
   ],
   "postedAt": "2026-11-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10343,7 +10343,7 @@
   ],
   "japanese": "none",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -10357,7 +10357,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10393,7 +10393,7 @@
   ],
   "postedAt": "2026-11-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10420,7 +10420,7 @@
   ],
   "postedAt": "2026-12-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10454,7 +10454,7 @@
   ],
   "postedAt": "2026-12-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10476,7 +10476,7 @@
   ],
   "japanese": "N1",
   "salaryMin": 6000000,
-  "salaryMax": 20000000,
+  "salaryMax": 15000000,
   "remote": "full",
   "applyFromAbroad": false,
   "visaSupport": false,
@@ -10490,7 +10490,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10526,7 +10526,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10562,7 +10562,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10594,7 +10594,7 @@
   ],
   "postedAt": "2026-12-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10630,7 +10630,7 @@
   ],
   "postedAt": "2026-10-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10666,7 +10666,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10702,7 +10702,7 @@
   ],
   "postedAt": "2026-08-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10738,7 +10738,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10774,7 +10774,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10810,7 +10810,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10846,7 +10846,7 @@
   ],
   "postedAt": "2026-04-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10882,7 +10882,7 @@
   ],
   "postedAt": "2025-02-03",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10918,7 +10918,7 @@
   ],
   "postedAt": "2026-06-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10954,7 +10954,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -10990,7 +10990,7 @@
   ],
   "postedAt": "2026-06-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11026,7 +11026,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11062,7 +11062,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11098,7 +11098,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11134,7 +11134,7 @@
   ],
   "postedAt": "2025-08-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11170,7 +11170,7 @@
   ],
   "postedAt": "2025-03-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11206,7 +11206,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11242,7 +11242,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11278,7 +11278,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11314,7 +11314,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11350,7 +11350,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11386,7 +11386,7 @@
   ],
   "postedAt": "2026-08-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11426,7 +11426,7 @@
   ],
   "postedAt": "2025-12-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11462,7 +11462,7 @@
   ],
   "postedAt": "2026-08-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11498,7 +11498,7 @@
   ],
   "postedAt": "2026-08-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11538,7 +11538,7 @@
   ],
   "postedAt": "2026-08-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-23",
+  "lastSeen": "2026-12-24",
   "status": "open",
   "closedAt": null
  },
@@ -11649,6 +11649,42 @@
   "lastSeen": "2026-12-16",
   "status": "closed",
   "closedAt": "2026-12-17"
+ },
+ {
+  "id": "a7ac39d16671",
+  "title": "Infrastructure Engineer (Azure)",
+  "company": "Bluefield Energy",
+  "companySlug": "bluefield-energy",
+  "category": "devops",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "N2",
+  "salaryMin": 8000000,
+  "salaryMax": 15000000,
+  "remote": "partial",
+  "applyFromAbroad": true,
+  "visaSupport": true,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/bluefield-energy/bluefield-energy-senior-cloud-engineer-azure-q992q6"
+   }
+  ],
+  "postedAt": "2026-11-10",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-23",
+  "status": "closed",
+  "closedAt": "2026-12-24"
  },
  {
   "id": "de8650ce6085",
@@ -12023,6 +12059,78 @@
   "lastSeen": "2026-12-16",
   "status": "closed",
   "closedAt": "2026-12-16"
+ },
+ {
+  "id": "e90670b714c8",
+  "title": "Databricks Resident Solutions Architect",
+  "company": "Ultra Tendency",
+  "companySlug": "ultra-tendency",
+  "category": "security",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "N2",
+  "salaryMin": 8000000,
+  "salaryMax": 20000000,
+  "remote": "partial",
+  "applyFromAbroad": false,
+  "visaSupport": false,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/ultra-tendency/ultra-tendency-databricks-resident-solutions-architect-mcxh4g"
+   }
+  ],
+  "postedAt": "2026-08-18",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-23",
+  "status": "closed",
+  "closedAt": "2026-12-24"
+ },
+ {
+  "id": "478e63b40ca9",
+  "title": "Senior Data Engineer - Databricks",
+  "company": "Ultra Tendency",
+  "companySlug": "ultra-tendency",
+  "category": "data",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "N2",
+  "salaryMin": 8000000,
+  "salaryMax": 20000000,
+  "remote": "partial",
+  "applyFromAbroad": false,
+  "visaSupport": false,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/ultra-tendency/ultra-tendency-senior-data-engineer---databricks-vwe9sw"
+   }
+  ],
+  "postedAt": "2026-08-18",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-23",
+  "status": "closed",
+  "closedAt": "2026-12-24"
  },
  {
   "id": "ee076ac72140",

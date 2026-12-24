@@ -54,7 +54,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 16000000
  },
  {
   "slug": "estie",
@@ -132,7 +132,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "mujin",
@@ -266,7 +266,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "qubitcore",
@@ -337,7 +337,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "rapyuta-robotics",
@@ -362,7 +362,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "geniee",
@@ -410,7 +410,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "nalalys",
@@ -461,7 +461,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "meetsmore",
@@ -558,7 +558,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "wizcorp",
@@ -625,7 +625,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "eve-autonomy",
@@ -672,7 +672,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "kanaria-tech",
@@ -695,7 +695,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "lunaris",
@@ -741,7 +741,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "owndays",
@@ -765,7 +765,7 @@
    "Tokyo"
   ],
   "salaryMin": 4000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "paypay-securities",
@@ -815,29 +815,6 @@
   "salaryMax": 11000000
  },
  {
-  "slug": "ultra-tendency",
-  "name": "Ultra Tendency",
-  "logoUrl": null,
-  "openJobs": 3,
-  "categories": [
-   "security",
-   "data"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 8000000,
-  "salaryMax": 20000000
- },
- {
   "slug": "zeals",
   "name": "Zeals",
   "logoUrl": null,
@@ -859,7 +836,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "alpaca",
@@ -879,7 +856,7 @@
   ],
   "cities": [],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "axelspace",
@@ -902,29 +879,6 @@
   ],
   "salaryMin": 6000000,
   "salaryMax": 9000000
- },
- {
-  "slug": "bluefield-energy",
-  "name": "Bluefield Energy",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "devops",
-   "ml"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 6000000,
-  "salaryMax": 15000000
  },
  {
   "slug": "channel",
@@ -969,7 +923,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "jamm",
@@ -1015,7 +969,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "katix",
@@ -1060,7 +1014,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "lowiro",
@@ -1195,7 +1149,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "rakuten-group",
@@ -1219,6 +1173,28 @@
   ],
   "salaryMin": 5600000,
   "salaryMax": 13000000
+ },
+ {
+  "slug": "rlwrld",
+  "name": "RLWRLD",
+  "logoUrl": null,
+  "openJobs": 2,
+  "categories": [
+   "embedded"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
  },
  {
   "slug": "solafune",
@@ -1264,7 +1240,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "thecoo",
@@ -1309,7 +1285,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "visasq",
@@ -1436,7 +1412,51 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "bluefield-energy",
+  "name": "Bluefield Energy",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 15000000
+ },
+ {
+  "slug": "bluefield-energy-in-japan",
+  "name": "Bluefield Energy in Japan",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "devops"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 15000000
  },
  {
   "slug": "cookpad",
@@ -1544,7 +1564,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "limina",
@@ -1566,7 +1586,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "mode",
@@ -1610,7 +1630,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "omakase-ai",
@@ -1632,7 +1652,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "piece",
@@ -1698,7 +1718,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "rokken",
@@ -1742,7 +1762,7 @@
    "Tokyo"
   ],
   "salaryMin": 6000000,
-  "salaryMax": 20000000
+  "salaryMax": 15000000
  },
  {
   "slug": "scoville",
@@ -1787,6 +1807,28 @@
   ],
   "salaryMin": 9000000,
   "salaryMax": 9000000
+ },
+ {
+  "slug": "ultra-tendency",
+  "name": "Ultra Tendency",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "security"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 8000000,
+  "salaryMax": 20000000
  },
  {
   "slug": "wovn",
