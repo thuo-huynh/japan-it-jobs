@@ -5,8 +5,8 @@
   "logoUrl": null,
   "openJobs": 30,
   "categories": [
-   "security",
    "backend",
+   "security",
    "em",
    "ml",
    "qa",
@@ -53,7 +53,7 @@
    "Nagoya",
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 6000000,
   "salaryMax": 16000000
  },
  {
@@ -131,7 +131,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 6000000,
   "salaryMax": 12000000
  },
  {
@@ -156,7 +156,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 5000000,
   "salaryMax": 30000000
  },
  {
@@ -265,7 +265,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 6000000,
   "salaryMax": 12500000
  },
  {
@@ -336,8 +336,32 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "geniee",
+  "name": "Geniee",
+  "logoUrl": null,
+  "openJobs": 6,
+  "categories": [
+   "ml",
+   "product",
+   "em"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 7000000,
+  "salaryMax": 40000000
  },
  {
   "slug": "rapyuta-robotics",
@@ -361,31 +385,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
- },
- {
-  "slug": "geniee",
-  "name": "Geniee",
-  "logoUrl": null,
-  "openJobs": 5,
-  "categories": [
-   "ml",
-   "em"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 7000000,
-  "salaryMax": 40000000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "ly-corporation",
@@ -409,8 +410,33 @@
    "Fukuoka",
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 6000000,
   "salaryMax": 15000000
+ },
+ {
+  "slug": "meetsmore",
+  "name": "MeetsMore",
+  "logoUrl": null,
+  "openJobs": 5,
+  "categories": [
+   "qa",
+   "em",
+   "security",
+   "fullstack"
+  ],
+  "tech": [
+   "TypeScript",
+   "JavaScript",
+   "Node.js",
+   "React",
+   "AWS",
+   "Vue"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6500000,
+  "salaryMax": 14000000
  },
  {
   "slug": "nalalys",
@@ -460,32 +486,32 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
-  "slug": "meetsmore",
-  "name": "MeetsMore",
+  "slug": "deepx",
+  "name": "DeepX",
   "logoUrl": null,
   "openJobs": 4,
   "categories": [
-   "em",
-   "security",
-   "fullstack"
+   "ml",
+   "devops",
+   "backend"
   ],
   "tech": [
-   "TypeScript",
    "JavaScript",
+   "Python",
    "React",
-   "Node.js",
-   "AWS",
-   "React Native"
+   "C++",
+   "Vue",
+   "Go"
   ],
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 6500000,
-  "salaryMax": 14000000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "paypay-card-corporation",
@@ -557,7 +583,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 6000000,
   "salaryMax": 13200000
  },
  {
@@ -583,6 +609,28 @@
   "salaryMax": 7920000
  },
  {
+  "slug": "axelspace",
+  "name": "Axelspace",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
+ },
+ {
   "slug": "blued",
   "name": "BLUED",
   "logoUrl": null,
@@ -603,29 +651,6 @@
   ],
   "salaryMin": 7000000,
   "salaryMax": 13000000
- },
- {
-  "slug": "deepx",
-  "name": "DeepX",
-  "logoUrl": null,
-  "openJobs": 3,
-  "categories": [
-   "devops",
-   "backend"
-  ],
-  "tech": [
-   "Python",
-   "Docker",
-   "JavaScript",
-   "React",
-   "Node.js",
-   "C++"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
  },
  {
   "slug": "eve-autonomy",
@@ -671,7 +696,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 6000000,
   "salaryMax": 10200000
  },
  {
@@ -694,8 +719,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "lunaris",
@@ -740,8 +765,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "owndays",
@@ -764,7 +789,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 4000000,
   "salaryMax": 12000000
  },
  {
@@ -789,6 +814,30 @@
   ],
   "salaryMin": null,
   "salaryMax": null
+ },
+ {
+  "slug": "rakuten-group",
+  "name": "Rakuten Group",
+  "logoUrl": null,
+  "openJobs": 3,
+  "categories": [
+   "product",
+   "data",
+   "qa"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 5600000,
+  "salaryMax": 13000000
  },
  {
   "slug": "toridori",
@@ -835,7 +884,7 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
+  "salaryMin": 6000000,
   "salaryMax": 15000000
  },
  {
@@ -855,28 +904,6 @@
    "Ruby"
   ],
   "cities": [],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
- },
- {
-  "slug": "axelspace",
-  "name": "Axelspace",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "ml"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
   "salaryMin": 6000000,
   "salaryMax": 9000000
  },
@@ -922,8 +949,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "jamm",
@@ -968,8 +995,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "katix",
@@ -1013,8 +1040,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "lowiro",
@@ -1148,31 +1175,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
- },
- {
-  "slug": "rakuten-group",
-  "name": "Rakuten Group",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "data",
-   "qa"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 5600000,
-  "salaryMax": 13000000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "rlwrld",
@@ -1239,8 +1243,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "thecoo",
@@ -1284,8 +1288,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "visasq",
@@ -1411,8 +1415,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "cookpad",
@@ -1519,8 +1523,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "limina",
@@ -1541,8 +1545,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "mode",
@@ -1585,8 +1589,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "omakase-ai",
@@ -1607,8 +1611,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "piece",
@@ -1673,8 +1677,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "rokken",
@@ -1717,8 +1721,8 @@
   "cities": [
    "Tokyo"
   ],
-  "salaryMin": 3600000,
-  "salaryMax": 9600000
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "scoville",
@@ -1763,6 +1767,28 @@
   ],
   "salaryMin": 9000000,
   "salaryMax": 9000000
+ },
+ {
+  "slug": "tradom",
+  "name": "TRADOM",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 3600000,
+  "salaryMax": 9600000
  },
  {
   "slug": "ultra-tendency",
