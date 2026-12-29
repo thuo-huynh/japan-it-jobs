@@ -1,5 +1,77 @@
 [
  {
+  "id": "434c2ffb9c24",
+  "title": "Avionics System Safety Engineer — ARP4761 / ARP4754A (eVTOL)",
+  "company": "abbeal",
+  "companySlug": "abbeal",
+  "category": "ml",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "none",
+  "salaryMin": 8000000,
+  "salaryMax": 16000000,
+  "remote": "none",
+  "applyFromAbroad": false,
+  "visaSupport": false,
+  "city": "Nagoya",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/abbeal/abbeal-avionics-system-safety-engineer--arp4761--arp4754a-evtol--aichi-tqpdjd"
+   }
+  ],
+  "postedAt": "2026-07-23",
+  "firstSeen": "2026-12-29",
+  "lastSeen": "2026-12-29",
+  "status": "open",
+  "closedAt": null
+ },
+ {
+  "id": "d06b3c1e5977",
+  "title": "System Safety Engineer, Aerospace eVTOL (ARP4761A / ARP4754A)",
+  "company": "abbeal",
+  "companySlug": "abbeal",
+  "category": "ml",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "none",
+  "salaryMin": 6000000,
+  "salaryMax": 9000000,
+  "remote": "none",
+  "applyFromAbroad": true,
+  "visaSupport": true,
+  "city": "Aichi",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/abbeal/abbeal-system-safety-engineer-aerospace-evtol-arp4761a--arp4754a-aichi-s18p96"
+   }
+  ],
+  "postedAt": "2026-12-28",
+  "firstSeen": "2026-12-29",
+  "lastSeen": "2026-12-29",
+  "status": "open",
+  "closedAt": null
+ },
+ {
   "id": "076a96785d1d",
   "title": "Data Scientist / ML Engineer",
   "company": "Axelspace",
@@ -19,8 +91,8 @@
   "salaryMin": 6000000,
   "salaryMax": 9000000,
   "remote": "partial",
-  "applyFromAbroad": true,
-  "visaSupport": true,
+  "applyFromAbroad": false,
+  "visaSupport": null,
   "city": "Tokyo",
   "country": "JP",
   "sources": [
@@ -31,7 +103,7 @@
   ],
   "postedAt": "2026-12-25",
   "firstSeen": "2026-12-26",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -71,7 +143,7 @@
   ],
   "postedAt": "2026-12-25",
   "firstSeen": "2026-12-26",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -107,7 +179,7 @@
   ],
   "postedAt": "2026-12-25",
   "firstSeen": "2026-12-26",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -143,7 +215,7 @@
   ],
   "postedAt": "2026-12-25",
   "firstSeen": "2026-12-26",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -183,7 +255,7 @@
   ],
   "postedAt": "2026-12-25",
   "firstSeen": "2026-12-26",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -219,7 +291,7 @@
   ],
   "postedAt": "2026-09-03",
   "firstSeen": "2026-12-26",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -255,7 +327,7 @@
   ],
   "postedAt": "2026-12-25",
   "firstSeen": "2026-12-26",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -291,7 +363,7 @@
   ],
   "postedAt": "2026-12-25",
   "firstSeen": "2026-12-26",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -327,7 +399,7 @@
   ],
   "postedAt": "2026-12-24",
   "firstSeen": "2026-12-25",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -363,7 +435,7 @@
   ],
   "postedAt": "2026-12-23",
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -399,7 +471,7 @@
   ],
   "postedAt": "2026-12-23",
   "firstSeen": "2026-12-24",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -435,7 +507,7 @@
   ],
   "postedAt": "2026-12-21",
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -471,7 +543,7 @@
   ],
   "postedAt": "2026-12-21",
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -507,7 +579,7 @@
   ],
   "postedAt": "2026-12-21",
   "firstSeen": "2026-12-22",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -543,7 +615,7 @@
   ],
   "postedAt": "2026-11-21",
   "firstSeen": "2026-12-19",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -579,7 +651,7 @@
   ],
   "postedAt": "2026-12-17",
   "firstSeen": "2026-12-18",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -615,7 +687,7 @@
   ],
   "postedAt": "2026-12-16",
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -651,7 +723,7 @@
   ],
   "postedAt": "2026-12-16",
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -687,7 +759,7 @@
   ],
   "postedAt": "2026-12-16",
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -723,7 +795,7 @@
   ],
   "postedAt": "2026-12-16",
   "firstSeen": "2026-12-17",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -763,7 +835,7 @@
   ],
   "postedAt": "2026-12-15",
   "firstSeen": "2026-12-16",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -803,7 +875,7 @@
   ],
   "postedAt": "2026-11-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -839,7 +911,7 @@
   ],
   "postedAt": "2026-11-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -875,7 +947,7 @@
   ],
   "postedAt": "2026-06-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -919,7 +991,7 @@
   ],
   "postedAt": "2026-07-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -955,7 +1027,7 @@
   ],
   "postedAt": "2026-11-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1003,7 +1075,7 @@
   ],
   "postedAt": "2025-12-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1039,7 +1111,7 @@
   ],
   "postedAt": "2026-07-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1079,7 +1151,7 @@
   ],
   "postedAt": "2026-07-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1115,7 +1187,7 @@
   ],
   "postedAt": "2026-07-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1151,7 +1223,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1191,7 +1263,7 @@
   ],
   "postedAt": "2025-12-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1227,7 +1299,7 @@
   ],
   "postedAt": "2024-11-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1263,7 +1335,7 @@
   ],
   "postedAt": "2026-10-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1299,7 +1371,7 @@
   ],
   "postedAt": "2026-10-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1326,7 +1398,7 @@
   ],
   "postedAt": "2026-09-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1362,7 +1434,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1398,7 +1470,7 @@
   ],
   "postedAt": "2026-04-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1434,7 +1506,7 @@
   ],
   "postedAt": "2026-10-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1474,7 +1546,7 @@
   ],
   "postedAt": "2026-07-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1514,7 +1586,7 @@
   ],
   "postedAt": "2026-09-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1554,7 +1626,7 @@
   ],
   "postedAt": "2026-09-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1590,7 +1662,7 @@
   ],
   "postedAt": "2026-09-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1626,7 +1698,7 @@
   ],
   "postedAt": "2026-12-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1662,7 +1734,7 @@
   ],
   "postedAt": "2026-10-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1694,7 +1766,7 @@
   ],
   "postedAt": "2026-07-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1734,7 +1806,7 @@
   ],
   "postedAt": "2026-09-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1770,7 +1842,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1806,7 +1878,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1842,7 +1914,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1878,7 +1950,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1914,7 +1986,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1950,7 +2022,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -1986,7 +2058,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2026,7 +2098,7 @@
   ],
   "postedAt": "2026-09-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2066,7 +2138,7 @@
   ],
   "postedAt": "2026-10-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2102,7 +2174,7 @@
   ],
   "postedAt": "2026-06-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2138,7 +2210,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2174,7 +2246,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2210,7 +2282,7 @@
   ],
   "postedAt": "2026-07-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2246,7 +2318,7 @@
   ],
   "postedAt": "2026-07-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2282,7 +2354,7 @@
   ],
   "postedAt": "2026-08-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2318,7 +2390,7 @@
   ],
   "postedAt": "2026-10-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2354,7 +2426,7 @@
   ],
   "postedAt": "2026-08-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2390,7 +2462,7 @@
   ],
   "postedAt": "2026-09-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2426,7 +2498,7 @@
   ],
   "postedAt": "2026-09-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2462,7 +2534,7 @@
   ],
   "postedAt": "2026-08-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2502,7 +2574,7 @@
   ],
   "postedAt": "2026-02-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2542,7 +2614,7 @@
   ],
   "postedAt": "2025-08-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2578,7 +2650,7 @@
   ],
   "postedAt": "2025-01-31",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2607,7 +2679,7 @@
   ],
   "postedAt": "2026-02-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2640,7 +2712,7 @@
   ],
   "postedAt": "2025-04-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2676,7 +2748,7 @@
   ],
   "postedAt": "2026-10-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2705,7 +2777,7 @@
   ],
   "postedAt": "2024-10-03",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2745,7 +2817,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2781,7 +2853,7 @@
   ],
   "postedAt": "2026-07-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2817,7 +2889,7 @@
   ],
   "postedAt": "2026-07-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2853,7 +2925,7 @@
   ],
   "postedAt": "2026-07-31",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2889,7 +2961,7 @@
   ],
   "postedAt": "2026-04-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2925,7 +2997,7 @@
   ],
   "postedAt": "2026-04-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2961,7 +3033,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -2997,7 +3069,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3024,7 +3096,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3060,7 +3132,7 @@
   ],
   "postedAt": "2026-09-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3095,7 +3167,7 @@
   ],
   "postedAt": "2024-10-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3135,7 +3207,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3168,7 +3240,7 @@
   ],
   "postedAt": "2026-12-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3208,7 +3280,7 @@
   ],
   "postedAt": "2026-10-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3248,7 +3320,7 @@
   ],
   "postedAt": "2025-08-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3288,7 +3360,7 @@
   ],
   "postedAt": "2026-03-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3328,7 +3400,7 @@
   ],
   "postedAt": "2025-06-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3364,7 +3436,7 @@
   ],
   "postedAt": "2026-09-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3404,7 +3476,7 @@
   ],
   "postedAt": "2026-09-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3440,7 +3512,7 @@
   ],
   "postedAt": "2026-06-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3476,7 +3548,7 @@
   ],
   "postedAt": "2026-07-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3512,7 +3584,7 @@
   ],
   "postedAt": "2026-08-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3548,7 +3620,7 @@
   ],
   "postedAt": "2026-08-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3584,7 +3656,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3620,7 +3692,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3656,7 +3728,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3692,7 +3764,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3728,7 +3800,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3764,7 +3836,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3800,7 +3872,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3836,7 +3908,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3872,7 +3944,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3908,7 +3980,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3948,7 +4020,7 @@
   ],
   "postedAt": "2026-09-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -3988,7 +4060,7 @@
   ],
   "postedAt": "2026-09-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4028,7 +4100,7 @@
   ],
   "postedAt": "2026-10-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4064,7 +4136,7 @@
   ],
   "postedAt": "2026-08-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4100,7 +4172,7 @@
   ],
   "postedAt": "2026-08-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4136,7 +4208,7 @@
   ],
   "postedAt": "2026-08-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4172,7 +4244,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4208,7 +4280,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4244,7 +4316,7 @@
   ],
   "postedAt": "2026-08-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4280,7 +4352,7 @@
   ],
   "postedAt": "2026-10-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4316,7 +4388,7 @@
   ],
   "postedAt": "2026-05-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4352,7 +4424,7 @@
   ],
   "postedAt": "2026-08-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4388,7 +4460,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4417,7 +4489,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4448,7 +4520,7 @@
   ],
   "postedAt": "2026-11-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4488,7 +4560,7 @@
   ],
   "postedAt": "2024-11-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4528,7 +4600,7 @@
   ],
   "postedAt": "2026-09-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4564,7 +4636,7 @@
   ],
   "postedAt": "2026-08-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4604,7 +4676,7 @@
   ],
   "postedAt": "2026-10-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4644,7 +4716,7 @@
   ],
   "postedAt": "2026-10-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4684,7 +4756,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4724,7 +4796,7 @@
   ],
   "postedAt": "2026-02-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4760,7 +4832,7 @@
   ],
   "postedAt": "2026-07-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4796,7 +4868,7 @@
   ],
   "postedAt": "2026-07-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4836,7 +4908,7 @@
   ],
   "postedAt": "2026-04-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4872,7 +4944,7 @@
   ],
   "postedAt": "2026-09-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4908,7 +4980,7 @@
   ],
   "postedAt": "2026-07-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4937,7 +5009,7 @@
   ],
   "postedAt": "2026-11-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -4973,7 +5045,7 @@
   ],
   "postedAt": "2026-09-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5013,7 +5085,7 @@
   ],
   "postedAt": "2026-12-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5053,7 +5125,7 @@
   ],
   "postedAt": "2026-06-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5093,7 +5165,7 @@
   ],
   "postedAt": "2026-06-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5133,7 +5205,7 @@
   ],
   "postedAt": "2026-04-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5173,7 +5245,7 @@
   ],
   "postedAt": "2026-10-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5213,7 +5285,7 @@
   ],
   "postedAt": "2026-10-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5249,7 +5321,7 @@
   ],
   "postedAt": "2026-03-31",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5282,7 +5354,7 @@
   ],
   "postedAt": "2026-04-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5318,7 +5390,7 @@
   ],
   "postedAt": "2026-01-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5345,7 +5417,7 @@
   ],
   "postedAt": "2026-01-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5381,7 +5453,7 @@
   ],
   "postedAt": "2026-01-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5408,7 +5480,7 @@
   ],
   "postedAt": "2026-01-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5448,7 +5520,7 @@
   ],
   "postedAt": "2026-03-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5484,7 +5556,7 @@
   ],
   "postedAt": "2025-10-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5520,7 +5592,7 @@
   ],
   "postedAt": "2026-10-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5556,7 +5628,7 @@
   ],
   "postedAt": "2026-10-15",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5591,7 +5663,7 @@
   ],
   "postedAt": "2025-08-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5631,7 +5703,7 @@
   ],
   "postedAt": "2026-08-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5671,7 +5743,7 @@
   ],
   "postedAt": "2025-11-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5705,7 +5777,7 @@
   ],
   "postedAt": "2026-01-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5745,7 +5817,7 @@
   ],
   "postedAt": "2026-12-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5785,7 +5857,7 @@
   ],
   "postedAt": "2026-07-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5816,7 +5888,7 @@
   ],
   "postedAt": "2025-10-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5856,7 +5928,7 @@
   ],
   "postedAt": "2026-12-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5896,7 +5968,7 @@
   ],
   "postedAt": "2026-11-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5936,7 +6008,7 @@
   ],
   "postedAt": "2026-09-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -5976,7 +6048,7 @@
   ],
   "postedAt": "2026-09-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6012,7 +6084,7 @@
   ],
   "postedAt": "2026-10-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6048,7 +6120,7 @@
   ],
   "postedAt": "2026-10-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6084,7 +6156,7 @@
   ],
   "postedAt": "2026-08-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6120,7 +6192,7 @@
   ],
   "postedAt": "2026-08-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6160,7 +6232,7 @@
   ],
   "postedAt": "2026-10-02",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6196,7 +6268,7 @@
   ],
   "postedAt": "2026-10-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6232,7 +6304,7 @@
   ],
   "postedAt": "2026-08-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6268,7 +6340,7 @@
   ],
   "postedAt": "2026-11-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6308,7 +6380,7 @@
   ],
   "postedAt": "2026-03-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6344,7 +6416,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6380,7 +6452,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6416,7 +6488,7 @@
   ],
   "postedAt": "2026-06-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6456,7 +6528,7 @@
   ],
   "postedAt": "2026-05-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6492,7 +6564,7 @@
   ],
   "postedAt": "2026-10-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6528,7 +6600,7 @@
   ],
   "postedAt": "2026-03-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6564,7 +6636,7 @@
   ],
   "postedAt": "2026-09-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6591,7 +6663,7 @@
   ],
   "postedAt": "2026-11-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6618,7 +6690,7 @@
   ],
   "postedAt": "2026-10-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6654,7 +6726,7 @@
   ],
   "postedAt": "2026-08-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6683,7 +6755,7 @@
   ],
   "postedAt": "2026-11-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6723,7 +6795,7 @@
   ],
   "postedAt": "2026-12-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6759,7 +6831,7 @@
   ],
   "postedAt": "2026-04-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6795,7 +6867,7 @@
   ],
   "postedAt": "2026-11-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6831,7 +6903,7 @@
   ],
   "postedAt": "2026-07-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6867,7 +6939,7 @@
   ],
   "postedAt": "2026-05-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6907,7 +6979,7 @@
   ],
   "postedAt": "2025-09-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -6963,7 +7035,7 @@
   ],
   "postedAt": "2025-10-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7007,7 +7079,7 @@
   ],
   "postedAt": "2026-01-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7047,7 +7119,7 @@
   ],
   "postedAt": "2026-06-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7095,7 +7167,7 @@
   ],
   "postedAt": "2026-05-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7135,7 +7207,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7171,7 +7243,7 @@
   ],
   "postedAt": "2025-12-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7207,7 +7279,7 @@
   ],
   "postedAt": "2026-05-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7247,7 +7319,7 @@
   ],
   "postedAt": "2026-11-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7287,7 +7359,7 @@
   ],
   "postedAt": "2026-07-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7323,7 +7395,7 @@
   ],
   "postedAt": "2026-06-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7359,7 +7431,7 @@
   ],
   "postedAt": "2026-05-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7395,7 +7467,7 @@
   ],
   "postedAt": "2026-05-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7431,7 +7503,7 @@
   ],
   "postedAt": "2025-05-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7467,7 +7539,7 @@
   ],
   "postedAt": "2024-06-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7501,7 +7573,7 @@
   ],
   "postedAt": "2026-06-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7533,7 +7605,7 @@
   ],
   "postedAt": "2025-10-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7569,7 +7641,7 @@
   ],
   "postedAt": "2025-07-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7601,7 +7673,7 @@
   ],
   "postedAt": "2024-04-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7636,7 +7708,7 @@
   ],
   "postedAt": "2025-12-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7676,7 +7748,7 @@
   ],
   "postedAt": "2025-12-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7712,7 +7784,7 @@
   ],
   "postedAt": "2026-06-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7752,7 +7824,7 @@
   ],
   "postedAt": "2026-08-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7788,43 +7860,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
-  "status": "open",
-  "closedAt": null
- },
- {
-  "id": "b850c22ca407",
-  "title": "Trading Systems Support, Risk & Quant Analytics",
-  "company": "Polymer Capital",
-  "companySlug": "polymer-capital",
-  "category": "ml",
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby",
-   "Rails",
-   "Java"
-  ],
-  "japanese": "none",
-  "salaryMin": 6000000,
-  "salaryMax": 9000000,
-  "remote": "none",
-  "applyFromAbroad": true,
-  "visaSupport": true,
-  "city": "Tokyo",
-  "country": "JP",
-  "sources": [
-   {
-    "source": "japandev",
-    "url": "https://japan-dev.com/jobs/polymer-capital/polymer-capital-trading-systems-support-risk--quant-analytics-clwfho"
-   }
-  ],
-  "postedAt": "2026-10-07",
-  "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7860,7 +7896,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7896,7 +7932,7 @@
   ],
   "postedAt": "2026-07-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7932,7 +7968,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -7968,7 +8004,7 @@
   ],
   "postedAt": "2026-07-06",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8004,7 +8040,7 @@
   ],
   "postedAt": "2026-04-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8040,7 +8076,7 @@
   ],
   "postedAt": "2026-05-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8076,7 +8112,7 @@
   ],
   "postedAt": "2026-04-09",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8112,7 +8148,7 @@
   ],
   "postedAt": "2026-05-01",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8152,7 +8188,7 @@
   ],
   "postedAt": "2026-04-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8188,7 +8224,7 @@
   ],
   "postedAt": "2026-10-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8224,7 +8260,7 @@
   ],
   "postedAt": "2026-10-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8260,7 +8296,7 @@
   ],
   "postedAt": "2026-11-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8296,7 +8332,7 @@
   ],
   "postedAt": "2026-11-20",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8336,7 +8372,7 @@
   ],
   "postedAt": "2026-11-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8372,7 +8408,7 @@
   ],
   "postedAt": "2026-10-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8412,7 +8448,7 @@
   ],
   "postedAt": "2026-02-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8452,7 +8488,7 @@
   ],
   "postedAt": "2026-10-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8492,7 +8528,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8532,7 +8568,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8568,7 +8604,7 @@
   ],
   "postedAt": "2026-07-31",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8604,7 +8640,7 @@
   ],
   "postedAt": "2026-07-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8640,7 +8676,7 @@
   ],
   "postedAt": "2026-08-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8680,7 +8716,7 @@
   ],
   "postedAt": "2024-08-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8716,7 +8752,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8752,7 +8788,7 @@
   ],
   "postedAt": "2026-09-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8792,7 +8828,7 @@
   ],
   "postedAt": "2026-10-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8808,9 +8844,9 @@
    "React",
    "Vue",
    "Go",
-   "AWS",
-   "GCP",
-   "Python"
+   "Python",
+   "Ruby",
+   "Rails"
   ],
   "japanese": "none",
   "salaryMin": 6000000,
@@ -8824,15 +8860,11 @@
    {
     "source": "japandev",
     "url": "https://japan-dev.com/jobs/synspective/synspective-fullstack-engineer-satellite-opearation-planning-tcir8l"
-   },
-   {
-    "source": "tokyodev",
-    "url": "https://www.tokyodev.com/companies/synspective/jobs/fullstack-engineer-satellite-operation-planning"
    }
   ],
-  "postedAt": "2026-09-02",
+  "postedAt": "2026-09-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8868,7 +8900,7 @@
   ],
   "postedAt": "2026-04-30",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8902,7 +8934,7 @@
   ],
   "postedAt": "2026-07-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8933,7 +8965,7 @@
   ],
   "postedAt": "2024-10-16",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -8962,7 +8994,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9002,7 +9034,7 @@
   ],
   "postedAt": "2026-11-05",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9038,7 +9070,7 @@
   ],
   "postedAt": "2026-08-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9078,7 +9110,7 @@
   ],
   "postedAt": "2026-09-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9109,7 +9141,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9141,7 +9173,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9181,7 +9213,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9221,7 +9253,7 @@
   ],
   "postedAt": "2026-11-21",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9261,7 +9293,7 @@
   ],
   "postedAt": "2026-11-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9301,7 +9333,7 @@
   ],
   "postedAt": "2026-05-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9331,7 +9363,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9367,7 +9399,7 @@
   ],
   "postedAt": "2026-05-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9407,7 +9439,7 @@
   ],
   "postedAt": "2026-09-14",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9447,7 +9479,7 @@
   ],
   "postedAt": "2026-06-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9487,7 +9519,7 @@
   ],
   "postedAt": "2026-06-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9523,7 +9555,7 @@
   ],
   "postedAt": "2026-09-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9559,7 +9591,7 @@
   ],
   "postedAt": "2026-09-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9599,7 +9631,7 @@
   ],
   "postedAt": "2026-09-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9639,7 +9671,7 @@
   ],
   "postedAt": "2026-09-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9675,7 +9707,7 @@
   ],
   "postedAt": "2026-08-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9711,7 +9743,7 @@
   ],
   "postedAt": "2026-09-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9751,7 +9783,7 @@
   ],
   "postedAt": "2026-09-29",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9791,7 +9823,7 @@
   ],
   "postedAt": "2026-02-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9831,7 +9863,7 @@
   ],
   "postedAt": "2026-04-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9867,7 +9899,7 @@
   ],
   "postedAt": "2025-09-13",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9903,7 +9935,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9939,7 +9971,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -9975,7 +10007,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10011,7 +10043,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10047,7 +10079,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10083,7 +10115,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10119,7 +10151,7 @@
   ],
   "postedAt": "2026-11-11",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10152,7 +10184,7 @@
   ],
   "postedAt": "2026-03-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10183,7 +10215,7 @@
   ],
   "postedAt": "2026-03-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10216,7 +10248,7 @@
   ],
   "postedAt": "2026-03-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10249,7 +10281,7 @@
   ],
   "postedAt": "2026-03-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10289,7 +10321,7 @@
   ],
   "postedAt": "2026-11-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10325,7 +10357,7 @@
   ],
   "postedAt": "2026-11-25",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10365,43 +10397,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
-  "status": "open",
-  "closedAt": null
- },
- {
-  "id": "5f6c29d0f59c",
-  "title": "Avionics System Safety Engineer — ARP4761 / ARP4754A (eVTOL) — Aichi",
-  "company": "abbeal",
-  "companySlug": "abbeal",
-  "category": "ml",
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby",
-   "Rails",
-   "Java"
-  ],
-  "japanese": "none",
-  "salaryMin": 8000000,
-  "salaryMax": 16000000,
-  "remote": "none",
-  "applyFromAbroad": false,
-  "visaSupport": false,
-  "city": "Nagoya",
-  "country": "JP",
-  "sources": [
-   {
-    "source": "japandev",
-    "url": "https://japan-dev.com/jobs/abbeal/abbeal-avionics-system-safety-engineer--arp4761--arp4754a-evtol--aichi-tqpdjd"
-   }
-  ],
-  "postedAt": "2026-07-23",
-  "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10437,7 +10433,7 @@
   ],
   "postedAt": "2026-11-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10473,7 +10469,7 @@
   ],
   "postedAt": "2026-11-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10509,7 +10505,7 @@
   ],
   "postedAt": "2026-11-26",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10545,7 +10541,7 @@
   ],
   "postedAt": "2026-12-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10581,7 +10577,7 @@
   ],
   "postedAt": "2026-11-17",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10608,7 +10604,7 @@
   ],
   "postedAt": "2026-12-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10642,7 +10638,7 @@
   ],
   "postedAt": "2026-12-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10678,7 +10674,7 @@
   ],
   "postedAt": "2026-11-18",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10714,7 +10710,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10750,7 +10746,7 @@
   ],
   "postedAt": "2026-07-23",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10782,7 +10778,7 @@
   ],
   "postedAt": "2026-12-08",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10818,7 +10814,7 @@
   ],
   "postedAt": "2026-10-28",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10854,7 +10850,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10890,7 +10886,7 @@
   ],
   "postedAt": "2026-08-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10926,7 +10922,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10962,7 +10958,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -10998,7 +10994,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11034,7 +11030,7 @@
   ],
   "postedAt": "2026-04-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11070,7 +11066,7 @@
   ],
   "postedAt": "2025-02-03",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11106,7 +11102,7 @@
   ],
   "postedAt": "2026-06-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11142,7 +11138,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11178,7 +11174,7 @@
   ],
   "postedAt": "2026-06-19",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11214,7 +11210,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11250,7 +11246,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11286,7 +11282,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11322,7 +11318,7 @@
   ],
   "postedAt": "2025-08-27",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11358,7 +11354,7 @@
   ],
   "postedAt": "2025-03-24",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11394,7 +11390,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11430,7 +11426,7 @@
   ],
   "postedAt": "2026-06-22",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11466,7 +11462,7 @@
   ],
   "postedAt": "2026-12-07",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11502,7 +11498,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11538,7 +11534,7 @@
   ],
   "postedAt": "2026-11-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11574,7 +11570,7 @@
   ],
   "postedAt": "2026-08-12",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11614,7 +11610,7 @@
   ],
   "postedAt": "2025-12-10",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11650,7 +11646,7 @@
   ],
   "postedAt": "2026-08-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11686,7 +11682,7 @@
   ],
   "postedAt": "2026-08-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -11726,7 +11722,7 @@
   ],
   "postedAt": "2026-08-04",
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-28",
+  "lastSeen": "2026-12-29",
   "status": "open",
   "closedAt": null
  },
@@ -12213,6 +12209,42 @@
   "closedAt": "2026-12-23"
  },
  {
+  "id": "b850c22ca407",
+  "title": "Trading Systems Support, Risk & Quant Analytics",
+  "company": "Polymer Capital",
+  "companySlug": "polymer-capital",
+  "category": "ml",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "none",
+  "salaryMin": 6000000,
+  "salaryMax": 9000000,
+  "remote": "none",
+  "applyFromAbroad": true,
+  "visaSupport": true,
+  "city": "Tokyo",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/polymer-capital/polymer-capital-trading-systems-support-risk--quant-analytics-clwfho"
+   }
+  ],
+  "postedAt": "2026-10-07",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-28",
+  "status": "closed",
+  "closedAt": "2026-12-29"
+ },
+ {
   "id": "3ccfd9f4d108",
   "title": "Lead/Senior Engineer",
   "company": "SAMANSA",
@@ -12535,6 +12567,42 @@
   "lastSeen": "2026-12-16",
   "status": "closed",
   "closedAt": "2026-12-16"
+ },
+ {
+  "id": "5f6c29d0f59c",
+  "title": "Avionics System Safety Engineer — ARP4761 / ARP4754A (eVTOL) — Aichi",
+  "company": "abbeal",
+  "companySlug": "abbeal",
+  "category": "ml",
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby",
+   "Rails",
+   "Java"
+  ],
+  "japanese": "none",
+  "salaryMin": 8000000,
+  "salaryMax": 16000000,
+  "remote": "none",
+  "applyFromAbroad": false,
+  "visaSupport": false,
+  "city": "Nagoya",
+  "country": "JP",
+  "sources": [
+   {
+    "source": "japandev",
+    "url": "https://japan-dev.com/jobs/abbeal/abbeal-avionics-system-safety-engineer--arp4761--arp4754a-evtol--aichi-tqpdjd"
+   }
+  ],
+  "postedAt": "2026-07-23",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-28",
+  "status": "closed",
+  "closedAt": "2026-12-29"
  },
  {
   "id": "94b81d3d2764",

@@ -31,10 +31,10 @@
   "slug": "abbeal",
   "name": "abbeal",
   "logoUrl": null,
-  "openJobs": 17,
+  "openJobs": 18,
   "categories": [
-   "security",
    "ml",
+   "security",
    "data",
    "embedded",
    "other",
@@ -50,6 +50,7 @@
    "Ruby"
   ],
   "cities": [
+   "Aichi",
    "Nagoya",
    "Tokyo"
   ],
@@ -1157,28 +1158,6 @@
   "salaryMax": 11060000
  },
  {
-  "slug": "polymer-capital",
-  "name": "Polymer Capital",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "ml"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 6000000,
-  "salaryMax": 9000000
- },
- {
   "slug": "rlwrld",
   "name": "RLWRLD",
   "logoUrl": null,
@@ -1238,7 +1217,7 @@
    "Vue",
    "Go",
    "Python",
-   "TypeScript"
+   "Ruby"
   ],
   "cities": [
    "Tokyo"
@@ -1635,6 +1614,28 @@
   ],
   "salaryMin": 9000000,
   "salaryMax": 12000000
+ },
+ {
+  "slug": "polymer-capital",
+  "name": "Polymer Capital",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
  },
  {
   "slug": "pubtex",
