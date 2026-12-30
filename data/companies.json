@@ -17,9 +17,9 @@
    "JavaScript",
    "React",
    "Go",
-   "Python",
    "Ruby",
-   "Rails"
+   "Rails",
+   "Vue"
   ],
   "cities": [
    "Tokyo"
@@ -31,7 +31,7 @@
   "slug": "abbeal",
   "name": "abbeal",
   "logoUrl": null,
-  "openJobs": 18,
+  "openJobs": 20,
   "categories": [
    "ml",
    "security",
@@ -1203,29 +1203,6 @@
   "salaryMax": 13000000
  },
  {
-  "slug": "synspective",
-  "name": "Synspective",
-  "logoUrl": null,
-  "openJobs": 2,
-  "categories": [
-   "fullstack",
-   "ml"
-  ],
-  "tech": [
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python",
-   "Ruby"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 6000000,
-  "salaryMax": 9000000
- },
- {
   "slug": "thecoo",
   "name": "THECOO",
   "logoUrl": null,
@@ -1767,6 +1744,28 @@
    "Tokyo"
   ],
   "salaryMin": 9000000,
+  "salaryMax": 9000000
+ },
+ {
+  "slug": "synspective",
+  "name": "Synspective",
+  "logoUrl": null,
+  "openJobs": 1,
+  "categories": [
+   "ml"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
   "salaryMax": 9000000
  },
  {
