@@ -31,10 +31,10 @@
   "slug": "abbeal",
   "name": "abbeal",
   "logoUrl": null,
-  "openJobs": 20,
+  "openJobs": 21,
   "categories": [
-   "ml",
    "security",
+   "ml",
    "data",
    "embedded",
    "other",
@@ -515,6 +515,29 @@
   "salaryMax": 9000000
  },
  {
+  "slug": "metanomaly",
+  "name": "Metanomaly",
+  "logoUrl": null,
+  "openJobs": 4,
+  "categories": [
+   "ml",
+   "fullstack"
+  ],
+  "tech": [
+   "JavaScript",
+   "React",
+   "Vue",
+   "Go",
+   "Python",
+   "Ruby"
+  ],
+  "cities": [
+   "Tokyo"
+  ],
+  "salaryMin": 6000000,
+  "salaryMax": 9000000
+ },
+ {
   "slug": "paypay-card-corporation",
   "name": "PayPay Card Corporation",
   "logoUrl": null,
@@ -744,29 +767,6 @@
    "Tokyo"
   ],
   "salaryMin": 4500000,
-  "salaryMax": 9000000
- },
- {
-  "slug": "metanomaly",
-  "name": "Metanomaly",
-  "logoUrl": null,
-  "openJobs": 3,
-  "categories": [
-   "fullstack",
-   "ml"
-  ],
-  "tech": [
-   "TypeScript",
-   "JavaScript",
-   "React",
-   "Vue",
-   "Go",
-   "Python"
-  ],
-  "cities": [
-   "Tokyo"
-  ],
-  "salaryMin": 6000000,
   "salaryMax": 9000000
  },
  {
